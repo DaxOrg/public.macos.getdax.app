@@ -3,25 +3,32 @@
     <channel>
         <title>DaxPro</title>
         <item>
-            <title>3.10.0</title>
-            <pubDate>Tue, 17 Nov 2026 21:56:20 +0000</pubDate>
-            <sparkle:version>267</sparkle:version>
-            <sparkle:shortVersionString>3.10.0</sparkle:shortVersionString>
+            <title>4.0.0</title>
+            <pubDate>Fri, 27 Nov 2026 18:31:26 +0000</pubDate>
+            <sparkle:version>268</sparkle:version>
+            <sparkle:shortVersionString>4.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Dax 3.10.0</title><body>
-<h1>Dax 3.10.0</h1>
+<html lang="en"><meta charset="utf-8"><title>Dax 4.0.0</title><body>
+<h1>Dax 4.0.0</h1>
 <ul>
-<li>Every Dax artifact now opens on your phone too. When an agent shows a plan or a Quick View card on the Mac, it also comes up over the Dax app on your phone. You can answer it on either device, and the first answer settles it. Artifacts are drawn dark, in Inter, and fit a phone screen. HTML files no longer show up in Times.</li>
-<li>When an agent asks a question, it now takes over the phone app. You can answer approvals from the phone, including the ones for secrets.</li>
-<li>The live screen is now a remote control. Switch between Picture mode (look and zoom) and Control mode, talk to paste words where your Mac’s cursor is, bring Dax to the front, type, upload a photo or file, or open the Mac’s controls. Turn the phone on its side and the tools move into a rail beside the screen, and the controls open in two columns.</li>
-<li>The mini Mac window on the Agents page can grow to half the screen, and tapping it opens the live screen.</li>
-<li>From your phone you can start any agent installed on your Mac, either in a new tab or in an existing one. Queued prompts now show in the agent list, and you can send one from an agent’s hold menu. Hold an agent to upload a file to it, and its progress shows on the agent screen.</li>
-<li>The Usage window now leads with how many credits you have left. When more than one copy of Dax is running, only one of them talks to your phone.</li>
+<li>A new first run. Dax opens on a short intro, then Get started walks you through it inside the Agents window: pick your agents, open a first folder and pair your phone. You end up in a working project, not an empty window.</li>
+<li>Step Away. From your phone, put a curtain over your Mac's screen with a message and when you'll be back. The pointer hides and the Mac asks for Touch ID or your password to lift it. Your phone still sees and drives the screen behind it.</li>
+<li>Local Link. When your phone and Mac are on the same network, they now talk to each other directly instead of through the cloud, so the live screen, controls and file sends are much faster. The Connection screen shows which way you're connected.</li>
+<li>Your Macs. Pair the phone with several Macs, even on different accounts, and see each one's screen live. Hold the Mac row to switch, and the phone only hears from the Mac you're on.</li>
+<li>See your Mac's camera from the phone, and let agents take a photo when you approve it. It's off until you turn it on in Settings › Dax › iPhone &amp; iPad.</li>
+<li>Agents show their progress as a checklist. An indicator now names its steps, nested under its row on the Mac, and tapping it on the phone shows what's done, what's running and what's left.</li>
+<li>Big files from the phone. Pro sends go straight to cloud storage, up to 10 GB, with progress everywhere you send from and a Sent list in the Drawer.</li>
+<li>Dax artifacts: minimise one to the Shelf and answer it later, send one to a single device, and get a real blur behind it. Pages that don't fit a phone are refused, so every plan reads well on both screens.</li>
+<li>Computer use. Agents can use your Mac's apps through a visible cursor that you can stop at any time. Anything that takes over your pointer asks you first.</li>
+<li>The agent's browser stays out of your way: it never brings Dax forward, switches your tab or takes your keyboard, and a human check such as a captcha goes to your phone. Idle tabs are suspended to save memory. The pane browser has a light and dark switch.</li>
+<li>Approve for 3 hours. Server commands, screen control and secrets can be allowed for three hours instead of once.</li>
+<li>Free space. From the phone, see how much build files, temporary files and app caches take on your Mac, and clear them.</li>
+<li>Also: Esc stops Claude Code and Codex, and Dax asks before a second ⌃C would quit them. You can start a new project folder from the phone, and the empty Agents page offers New Folder and Clone Repository. The Permissions window can grant Full Disk Access. Dax no longer says "Shepherd" anywhere.</li>
 </ul>
 </body></html>
 ]]></description>
-            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v3.10.0/Dax.zip" length="133925090" type="application/octet-stream" sparkle:edSignature="5lATe3CqfSL1AR8d26fDj8C1UCu0/jNNQGCmJ7meH1btSgSRL2CZ2vBiWrItTDoXOOp4REkKxaES91Ct2uN3DA=="/>
+            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.0.0/Dax.zip" length="136769283" type="application/octet-stream" sparkle:edSignature="LCUudrFAkHpC3ilG4hi/uq8mxHJg9OBThNd2ME0/hdM/bIR4IMGDOuIBZ5eo4PzkPExh46WL1ZHuvvDXEvrwBg=="/>
         </item>
     </channel>
 </rss>
