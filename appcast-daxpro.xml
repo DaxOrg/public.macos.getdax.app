@@ -3,27 +3,22 @@
     <channel>
         <title>DaxPro</title>
         <item>
-            <title>4.0.1</title>
-            <pubDate>Sun, 29 Nov 2026 03:10:54 +0000</pubDate>
-            <sparkle:version>269</sparkle:version>
-            <sparkle:shortVersionString>4.0.1</sparkle:shortVersionString>
+            <title>4.0.2</title>
+            <pubDate>Sun, 29 Nov 2026 08:08:43 +0000</pubDate>
+            <sparkle:version>270</sparkle:version>
+            <sparkle:shortVersionString>4.0.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Dax 4.0.1</title><body>
-<h1>Dax 4.0.1</h1>
+<html lang="en"><meta charset="utf-8"><title>Dax 4.0.2</title><body>
+<h1>Dax 4.0.2</h1>
 <ul>
-<li>Dax's tools now reach your agents on a new Mac. If Claude Code or Codex was installed after Dax first opened, their sessions started without any of Dax's tools. Dax now adds them as soon as an agent arrives, and checks again before it starts a session.</li>
-<li>Install all, on the MCP page. The Installed tab says how many of Dax's tools Claude Code or Codex has. One press installs any that are missing and restarts the agent on the same conversation so it can use them straight away.</li>
-<li>Fast start. In Get started, pick an agent and press Start, and it opens in a first project for you.</li>
-<li>A bare Mac can now install everything from Get started: Codex installs without npm or Homebrew, and agents that need Node.js get Homebrew and Node set up first, with one approval for the lot.</li>
-<li>Searching for agents no longer looks through Desktop, Documents and Downloads, so macOS stops asking for access to them.</li>
-<li>Return now sends what you typed into an agent from your phone.</li>
-<li>Companion menus no longer flicker.</li>
-<li>Smoother computer use, pane browser and Quick View cards for agents.</li>
+<li>Dax artifacts and Quick View cards show up again when an agent asks you something. Once a card with choices was waiting for your answer, every later card from the same session got stuck behind it: nothing appeared on your Mac or phone, and the agent's call hung. Each card now goes straight to your screen, whatever else is waiting.</li>
+<li>Stopping an agent's waiting card in Claude Code now takes the card down too, instead of leaving it up for an answer nobody reads.</li>
+<li>Questions from agents (dax-ask) no longer queue behind one another in the same session.</li>
 </ul>
 </body></html>
 ]]></description>
-            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.0.1/Dax.zip" length="137295650" type="application/octet-stream" sparkle:edSignature="ghy2YN43m7/+agwpNdt7XMEY2uPjB/LnQgZPr9rClDgE2seCrK7ltDvMQvDRWH7iMdNK9ewofUd8ADc3OXW5Dw=="/>
+            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.0.2/Dax.zip" length="137301667" type="application/octet-stream" sparkle:edSignature="xAJB1r0jrdYckw4CwIIZ0dK045GNBQryZAk4+4nCsqobFJrYjJIhee6Z8Igeo13QeD4tvTROp+Yrza3V1K9KBQ=="/>
         </item>
     </channel>
 </rss>
