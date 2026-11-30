@@ -3,23 +3,21 @@
     <channel>
         <title>DaxPro</title>
         <item>
-            <title>4.1.0</title>
-            <pubDate>Sun, 29 Nov 2026 23:52:51 +0000</pubDate>
-            <sparkle:version>271</sparkle:version>
-            <sparkle:shortVersionString>4.1.0</sparkle:shortVersionString>
+            <title>4.1.1</title>
+            <pubDate>Mon, 30 Nov 2026 02:31:43 +0000</pubDate>
+            <sparkle:version>272</sparkle:version>
+            <sparkle:shortVersionString>4.1.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Dax 4.1.0</title><body>
-<h1>Dax 4.1.0</h1>
+<html lang="en"><meta charset="utf-8"><title>Dax 4.1.1</title><body>
+<h1>Dax 4.1.1</h1>
 <ul>
-<li>Claude Code and every other agent now start reliably on a new Mac or a new macOS user. Claude Code's installer puts <code>claude</code> in a folder that a brand-new account doesn't search, so the first pane could answer "command not found". Before Dax types an agent's name, it now checks that the agent runs and that the terminal can find it, and it adds the agent's folder for that terminal if it can't.</li>
-<li>After installing any agent (Claude Code, Codex, Kimi, OpenCode, Cursor and the rest), Dax adds the agent's folder to your shell profile when nothing else does, so it also works in Terminal and every new pane. Agents installed on a server get the same line.</li>
-<li>If an agent is installed but won't run, Dax says so and points you to Reinstall, instead of opening a pane that shows an error.</li>
-<li>The agent setup card shows a real download percentage while an agent installs, and offers Start again if the download stalls.</li>
+<li>Installing an agent now shows how big the download is and roughly how long is left, for example "31 of 86 MB · about 1 min left", instead of a number counting up with no end in sight.</li>
+<li>Dax now knows the download size of every agent it installs with a script: Antigravity, Codex, Cursor, Kimi, OpenCode, Copilot, Amp, Droid, Grok, Devin, Kiro, Pi, Maki and Qoder, as well as Claude Code. Where a size isn't known, the card shows how long the download has been going.</li>
 </ul>
 </body></html>
 ]]></description>
-            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.1.0/Dax.zip" length="137395504" type="application/octet-stream" sparkle:edSignature="nrxEkoHE9ZFXj1jOEgW8zrfmAyRrTOvlLtfEGORC8B9ot8bRCIdgrVwkqoXa6yY9JnX7SrsCPuO1c+Xn0B09DA=="/>
+            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.1.1/Dax.zip" length="137403474" type="application/octet-stream" sparkle:edSignature="uwv9SQZrfCW7OZ9E/30T7xI5OB/u2o0sWxg8i6B5BYtaARVw4KwbzUhVtuyYaAleTZOJ9zb/dU9DKwojPAmWDQ=="/>
         </item>
     </channel>
 </rss>
