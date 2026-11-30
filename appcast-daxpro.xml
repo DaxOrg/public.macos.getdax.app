@@ -3,22 +3,23 @@
     <channel>
         <title>DaxPro</title>
         <item>
-            <title>4.0.2</title>
-            <pubDate>Sun, 29 Nov 2026 08:08:43 +0000</pubDate>
-            <sparkle:version>270</sparkle:version>
-            <sparkle:shortVersionString>4.0.2</sparkle:shortVersionString>
+            <title>4.1.0</title>
+            <pubDate>Sun, 29 Nov 2026 23:52:51 +0000</pubDate>
+            <sparkle:version>271</sparkle:version>
+            <sparkle:shortVersionString>4.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Dax 4.0.2</title><body>
-<h1>Dax 4.0.2</h1>
+<html lang="en"><meta charset="utf-8"><title>Dax 4.1.0</title><body>
+<h1>Dax 4.1.0</h1>
 <ul>
-<li>Dax artifacts and Quick View cards show up again when an agent asks you something. Once a card with choices was waiting for your answer, every later card from the same session got stuck behind it: nothing appeared on your Mac or phone, and the agent's call hung. Each card now goes straight to your screen, whatever else is waiting.</li>
-<li>Stopping an agent's waiting card in Claude Code now takes the card down too, instead of leaving it up for an answer nobody reads.</li>
-<li>Questions from agents (dax-ask) no longer queue behind one another in the same session.</li>
+<li>Claude Code and every other agent now start reliably on a new Mac or a new macOS user. Claude Code's installer puts <code>claude</code> in a folder that a brand-new account doesn't search, so the first pane could answer "command not found". Before Dax types an agent's name, it now checks that the agent runs and that the terminal can find it, and it adds the agent's folder for that terminal if it can't.</li>
+<li>After installing any agent (Claude Code, Codex, Kimi, OpenCode, Cursor and the rest), Dax adds the agent's folder to your shell profile when nothing else does, so it also works in Terminal and every new pane. Agents installed on a server get the same line.</li>
+<li>If an agent is installed but won't run, Dax says so and points you to Reinstall, instead of opening a pane that shows an error.</li>
+<li>The agent setup card shows a real download percentage while an agent installs, and offers Start again if the download stalls.</li>
 </ul>
 </body></html>
 ]]></description>
-            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.0.2/Dax.zip" length="137301667" type="application/octet-stream" sparkle:edSignature="xAJB1r0jrdYckw4CwIIZ0dK045GNBQryZAk4+4nCsqobFJrYjJIhee6Z8Igeo13QeD4tvTROp+Yrza3V1K9KBQ=="/>
+            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.1.0/Dax.zip" length="137395504" type="application/octet-stream" sparkle:edSignature="nrxEkoHE9ZFXj1jOEgW8zrfmAyRrTOvlLtfEGORC8B9ot8bRCIdgrVwkqoXa6yY9JnX7SrsCPuO1c+Xn0B09DA=="/>
         </item>
     </channel>
 </rss>
