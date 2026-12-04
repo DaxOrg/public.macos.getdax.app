@@ -3,21 +3,29 @@
     <channel>
         <title>DaxPro</title>
         <item>
-            <title>4.1.1</title>
-            <pubDate>Mon, 30 Nov 2026 02:31:43 +0000</pubDate>
-            <sparkle:version>272</sparkle:version>
-            <sparkle:shortVersionString>4.1.1</sparkle:shortVersionString>
+            <title>4.2.2</title>
+            <pubDate>Fri, 04 Dec 2026 23:01:24 +0000</pubDate>
+            <sparkle:version>273</sparkle:version>
+            <sparkle:shortVersionString>4.2.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Dax 4.1.1</title><body>
-<h1>Dax 4.1.1</h1>
+<html lang="en"><meta charset="utf-8"><title>Dax 4.2.2</title><body>
+<h1>Dax 4.2.2</h1>
 <ul>
-<li>Installing an agent now shows how big the download is and roughly how long is left, for example "31 of 86 MB · about 1 min left", instead of a number counting up with no end in sight.</li>
-<li>Dax now knows the download size of every agent it installs with a script: Antigravity, Codex, Cursor, Kimi, OpenCode, Copilot, Amp, Droid, Grok, Devin, Kiro, Pi, Maki and Qoder, as well as Claude Code. Where a size isn't known, the card shows how long the download has been going.</li>
+<li><strong>Answer your agents from your phone.</strong> When an agent is waiting on a menu, its choices show as buttons on the phone; tap one to answer. A Mac with an agent waiting shows a hand and an orange edge in Your Macs.</li>
+<li><strong>Safer phone pairing.</strong> A new phone now waits for this Mac to approve it before it joins, the Mac names itself on the waiting screen, and a phone that stops waiting withdraws its request. Watch-only guests can look but never act.</li>
+<li><strong>Your Macs, together.</strong> See your other Macs, and Macs on your linked accounts, in the Machines window; send files Mac to Mac; let agents use your other Macs. Daxes on the same network show under Nearby, and this Mac never offers to connect to itself.</li>
+<li><strong>Game Studio.</strong> Build and play Clay Engine games in a Dax pane: an agent builds while a cover shows its progress, a broken game is fixed and reloaded, gameplay records to a clip, a game can become a Mac app in Launchpad, and you can play it live on your phone.</li>
+<li><strong>Pictures, videos and PDFs float like Quick Look.</strong> A single picture or video floats over your screen with a glass bar; videos get Dax's own controls and scrub with a two-finger swipe; a PDF floats as a column of pages with a scrubber.</li>
+<li><strong>Plans and reports always readable.</strong> Dax refuses an agent's page whose text is too faint for its background or whose words are crushed into narrow columns, fixes any it misses, and agents get the full rules as a skill. Several versions of a design now stack on one card with a jump rail.</li>
+<li><strong>The pane browser</strong> saves passwords and cards, fills logins and split card forms, keeps logins apart on shared hosts, and cancels downloads properly.</li>
+<li><strong>On the phone:</strong> an offline Mac shows when it was last seen, a Text prompt with an Enter switch, three-finger swipes to switch the Mac's desktops, web pages drawn on white as Safari does, and the Mac's temperature as Cool, OK or Hot.</li>
+<li><strong>Setup</strong> asks how you'd like your agents set up, adds nothing to an agent until you say yes, shows the rough cost of Dax's tools, and no longer asks for Input Monitoring. Rarely used Dax tools now load only when an agent needs them, so every session starts lighter.</li>
+<li>Panes are named after their work, not the last instruction you sent. Settings shows update status instead of a silent check button.</li>
 </ul>
 </body></html>
 ]]></description>
-            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.1.1/Dax.zip" length="137403474" type="application/octet-stream" sparkle:edSignature="uwv9SQZrfCW7OZ9E/30T7xI5OB/u2o0sWxg8i6B5BYtaARVw4KwbzUhVtuyYaAleTZOJ9zb/dU9DKwojPAmWDQ=="/>
+            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.2.2/Dax.zip" length="143011514" type="application/octet-stream" sparkle:edSignature="DMhGsz1gQ+BMAV21OTc1zJlxulqpptm0pVRy2jHRvIy9JabbybrybjQAgKjAkJHWLjWzvxygL+FRCHJqerRdBA=="/>
         </item>
     </channel>
 </rss>
