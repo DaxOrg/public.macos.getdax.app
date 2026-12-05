@@ -1,0 +1,60 @@
+{
+  "version": "4.2.2",
+  "date": "2026-12-04",
+  "summary": "Answer your agents from your phone, approve new phones before they pair, see all your Macs together, and build games in Game Studio.",
+  "sections": [
+    {
+      "title": "Highlights",
+      "items": [
+        {
+          "icon": "iphone",
+          "title": "Answer your agents from your phone",
+          "body": "When an agent is waiting on a menu, its choices show as buttons on the phone; tap one to answer. A Mac with an agent waiting shows a hand and an orange edge in Your Macs.",
+          "image": "whatsnew-4.2.2-phone-answers.png"
+        },
+        {
+          "icon": "iphone",
+          "title": "Safer phone pairing",
+          "body": "A new phone now waits for this Mac to approve it before it joins, the Mac names itself on the waiting screen, and a phone that stops waiting withdraws its request. Watch-only guests can look but never act.",
+          "image": "whatsnew-4.2.2-pairing.png"
+        },
+        {
+          "icon": "desktopcomputer",
+          "title": "Your Macs, together",
+          "body": "See your other Macs, and Macs on your linked accounts, in the Machines window; send files Mac to Mac; let agents use your other Macs. Daxes on the same network show under Nearby, and this Mac never offers to connect to itself.",
+          "image": "whatsnew-4.2.2-your-macs.png"
+        },
+        {
+          "icon": "gamecontroller",
+          "title": "Game Studio",
+          "body": "Build and play Clay Engine games in a Dax pane: an agent builds while a cover shows its progress, a broken game is fixed and reloaded, gameplay records to a clip, a game can become a Mac app in Launchpad, and you can play it live on your phone.",
+          "image": "whatsnew-4.2.2-game.jpg"
+        },
+        {
+          "icon": "film",
+          "title": "Pictures, videos and PDFs float like Quick Look",
+          "body": "A single picture or video floats over your screen with a glass bar; videos get Dax's own controls and scrub with a two-finger swipe; a PDF floats as a column of pages with a scrubber.",
+          "image": "whatsnew-4.2.2-media.jpg"
+        },
+        {
+          "icon": "doc.richtext",
+          "title": "Plans and reports always readable",
+          "body": "Dax refuses an agent's page whose text is too faint for its background or whose words are crushed into narrow columns, fixes any it misses, and agents get the full rules as a skill. Several versions of a design now stack on one card with a jump rail.",
+          "image": "whatsnew-4.2.2-artifacts.jpg"
+        },
+        {
+          "body": "**The pane browser** saves passwords and cards, fills logins and split card forms, keeps logins apart on shared hosts, and cancels downloads properly."
+        },
+        {
+          "body": "**On the phone:** an offline Mac shows when it was last seen, a Text prompt with an Enter switch, three-finger swipes to switch the Mac's desktops, web pages drawn on white as Safari does, and the Mac's temperature as Cool, OK or Hot."
+        },
+        {
+          "body": "**Setup** asks how you'd like your agents set up, adds nothing to an agent until you say yes, shows the rough cost of Dax's tools, and no longer asks for Input Monitoring. Rarely used Dax tools now load only when an agent needs them, so every session starts lighter."
+        },
+        {
+          "body": "Panes are named after their work, not the last instruction you sent. Settings shows update status instead of a silent check button."
+        }
+      ]
+    }
+  ]
+}
