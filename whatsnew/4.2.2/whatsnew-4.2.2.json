@@ -28,19 +28,19 @@
           "icon": "gamecontroller",
           "title": "Game Studio",
           "body": "Build and play Clay Engine games in a Dax pane: an agent builds while a cover shows its progress, a broken game is fixed and reloaded, gameplay records to a clip, a game can become a Mac app in Launchpad, and you can play it live on your phone.",
-          "image": "whatsnew-4.2.2-game.jpg"
+          "image": "whatsnew-4.2.2-game-hills.jpg"
         },
         {
           "icon": "film",
           "title": "Pictures, videos and PDFs float like Quick Look",
           "body": "A single picture or video floats over your screen with a glass bar; videos get Dax's own controls and scrub with a two-finger swipe; a PDF floats as a column of pages with a scrubber.",
-          "image": "whatsnew-4.2.2-media.jpg"
+          "image": "whatsnew-4.2.2-media-hills.jpg"
         },
         {
           "icon": "doc.richtext",
           "title": "Plans and reports always readable",
           "body": "Dax refuses an agent's page whose text is too faint for its background or whose words are crushed into narrow columns, fixes any it misses, and agents get the full rules as a skill. Several versions of a design now stack on one card with a jump rail.",
-          "image": "whatsnew-4.2.2-artifacts.jpg"
+          "image": "whatsnew-4.2.2-artifacts-hills.jpg"
         },
         {
           "body": "**The pane browser** saves passwords and cards, fills logins and split card forms, keeps logins apart on shared hosts, and cancels downloads properly."
