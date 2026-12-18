@@ -1,0 +1,78 @@
+{
+ "version": "4.3.0",
+ "date": "2026-12-18",
+ "summary": "Go live from Dax, publish games to dax.games, agents that already know Dax's tools, and a phone that hears your Mac.",
+ "sections": [
+  {
+   "title": "Highlights",
+   "items": [
+    {
+     "icon": "dot.radiowaves.left.and.right",
+     "title": "Go live from Dax",
+     "body": "Live puts your cameras, screens and pictures together in scenes, each with its own layers, Green Screen, rounded corners and presets. Record takes, or go live on YouTube or any RTMP server.",
+     "image": "whatsnew-4.3.0-live.jpg"
+    },
+    {
+     "icon": "gamecontroller",
+     "title": "Publish games to dax.games",
+     "body": "Game Studio's Deploy panel gives a game its own page on dax.games, with a trailer and screenshots its agent makes, a description written from its code, and Stats and Feedback from players. Any agent can publish when you say \"publish my game\".",
+     "image": "whatsnew-4.3.0-deploy.jpg"
+    },
+    {
+     "icon": "sparkles",
+     "title": "Agents already know Dax",
+     "body": "Every agent in a Dax pane is told what Dax's tools can do, so you don't have to say it. Edit the brief in Settings; it reaches OpenCode's free models too, and OpenCode gets Dax cards and questions back at once.",
+     "image": "whatsnew-4.3.0-brief.jpg"
+    },
+    {
+     "icon": "iphone",
+     "title": "Your phone, closer to your Mac",
+     "body": "Hear the Mac and talk through it from the phone. Files over 95 MB reach the phone through Dax Cloud, with a real progress bar. What you send while the Mac is offline waits and goes when it's back, and the phone shows why a Mac went offline. Every Dax account can now use the iPhone app.",
+     "image": "whatsnew-4.3.0-phone.png",
+     "phone": {
+      "image": "whatsnew-4.3.0-phone-3d.png",
+      "focus": [
+       0.5,
+       0.658,
+       2.3
+      ],
+      "spinners": [
+       [
+        0.4978,
+        0.9428,
+        0.034
+       ]
+      ]
+     }
+    },
+    {
+     "icon": "square.and.arrow.up",
+     "title": "Share straight from a card",
+     "body": "Any picture, video, sound or PDF in an agent's card has a Share button, on the Mac and the phone. Videos open full screen in Dax's own player, and pictures open full screen when clicked.",
+     "image": "whatsnew-4.3.0-share.jpg"
+    },
+    {
+     "body": "**Agents start reliably:** Dax starts the copy of an agent it has proven runs, lets npm-installed agents through when node isn't in /usr/bin, and shows Codex, agy and agents with background shells as working."
+    },
+    {
+     "body": "**The Shelf** opens on the desktop you're on when you rest the pointer on its edge, has a tab always on its edge, and scrolls fast on the Mac and the phone."
+    },
+    {
+     "body": "**On the phone:** Media Center as a remote (recorder with a teleprompter in step, player, AI Video as a filmstrip), Game Studio from the + menu, pairing without the camera, the terminal fitted to the pane's width, and a sideways remote whose controls swipe away."
+    },
+    {
+     "body": "**20 new badges** for what Dax does beyond its accelerators, and the lid switch is back."
+    },
+    {
+     "body": "**First run** explains each permission in one line before macOS asks, offers four agents, and spotlights holding an agent."
+    },
+    {
+     "body": "**The pane browser** opens GoDaddy, stays signed in across a quit, passes human checks before asking you, and leaves sign-in pages alone."
+    },
+    {
+     "body": "**Fixes:** Dax no longer freezes for seconds after launch, times follow the Mac's own time zone, and games no longer ask for the microphone in Dax's name."
+    }
+   ]
+  }
+ ]
+}
