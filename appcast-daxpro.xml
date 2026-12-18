@@ -3,29 +3,32 @@
     <channel>
         <title>DaxPro</title>
         <item>
-            <title>4.2.2</title>
-            <pubDate>Fri, 04 Dec 2026 23:01:24 +0000</pubDate>
-            <sparkle:version>273</sparkle:version>
-            <sparkle:shortVersionString>4.2.2</sparkle:shortVersionString>
+            <title>4.3.0</title>
+            <pubDate>Fri, 18 Dec 2026 08:41:20 +0000</pubDate>
+            <sparkle:version>274</sparkle:version>
+            <sparkle:shortVersionString>4.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Dax 4.2.2</title><body>
-<h1>Dax 4.2.2</h1>
+<html lang="en"><meta charset="utf-8"><title>Dax 4.3.0</title><body>
+<h1>Dax 4.3.0</h1>
+<p>Go live from Dax, publish games to dax.games, agents that already know Dax's tools, and a phone that hears your Mac.</p>
 <ul>
-<li><strong>Answer your agents from your phone.</strong> When an agent is waiting on a menu, its choices show as buttons on the phone; tap one to answer. A Mac with an agent waiting shows a hand and an orange edge in Your Macs.</li>
-<li><strong>Safer phone pairing.</strong> A new phone now waits for this Mac to approve it before it joins, the Mac names itself on the waiting screen, and a phone that stops waiting withdraws its request. Watch-only guests can look but never act.</li>
-<li><strong>Your Macs, together.</strong> See your other Macs, and Macs on your linked accounts, in the Machines window; send files Mac to Mac; let agents use your other Macs. Daxes on the same network show under Nearby, and this Mac never offers to connect to itself.</li>
-<li><strong>Game Studio.</strong> Build and play Clay Engine games in a Dax pane: an agent builds while a cover shows its progress, a broken game is fixed and reloaded, gameplay records to a clip, a game can become a Mac app in Launchpad, and you can play it live on your phone.</li>
-<li><strong>Pictures, videos and PDFs float like Quick Look.</strong> A single picture or video floats over your screen with a glass bar; videos get Dax's own controls and scrub with a two-finger swipe; a PDF floats as a column of pages with a scrubber.</li>
-<li><strong>Plans and reports always readable.</strong> Dax refuses an agent's page whose text is too faint for its background or whose words are crushed into narrow columns, fixes any it misses, and agents get the full rules as a skill. Several versions of a design now stack on one card with a jump rail.</li>
-<li><strong>The pane browser</strong> saves passwords and cards, fills logins and split card forms, keeps logins apart on shared hosts, and cancels downloads properly.</li>
-<li><strong>On the phone:</strong> an offline Mac shows when it was last seen, a Text prompt with an Enter switch, three-finger swipes to switch the Mac's desktops, web pages drawn on white as Safari does, and the Mac's temperature as Cool, OK or Hot.</li>
-<li><strong>Setup</strong> asks how you'd like your agents set up, adds nothing to an agent until you say yes, shows the rough cost of Dax's tools, and no longer asks for Input Monitoring. Rarely used Dax tools now load only when an agent needs them, so every session starts lighter.</li>
-<li>Panes are named after their work, not the last instruction you sent. Settings shows update status instead of a silent check button.</li>
+<li><strong>Go live from Dax</strong> Live puts your cameras, screens and pictures together in scenes, each with its own layers, Green Screen, rounded corners and presets. Record takes, or go live on YouTube or any RTMP server.</li>
+<li><strong>Publish games to dax.games</strong> Game Studio's Deploy panel gives a game its own page on dax.games, with a trailer and screenshots its agent makes, a description written from its code, and Stats and Feedback from players. Any agent can publish when you say "publish my game".</li>
+<li><strong>Agents already know Dax</strong> Every agent in a Dax pane is told what Dax's tools can do, so you don't have to say it. Edit the brief in Settings; it reaches OpenCode's free models too, and OpenCode gets Dax cards and questions back at once.</li>
+<li><strong>Your phone, closer to your Mac</strong> Hear the Mac and talk through it from the phone. Files over 95 MB reach the phone through Dax Cloud, with a real progress bar. What you send while the Mac is offline waits and goes when it's back, and the phone shows why a Mac went offline. Every Dax account can now use the iPhone app.</li>
+<li><strong>Share straight from a card</strong> Any picture, video, sound or PDF in an agent's card has a Share button, on the Mac and the phone. Videos open full screen in Dax's own player, and pictures open full screen when clicked.</li>
+<li><b>Agents start reliably:</b> Dax starts the copy of an agent it has proven runs, lets npm-installed agents through when node isn't in /usr/bin, and shows Codex, agy and agents with background shells as working.</li>
+<li><b>The Shelf</b> opens on the desktop you're on when you rest the pointer on its edge, has a tab always on its edge, and scrolls fast on the Mac and the phone.</li>
+<li><b>On the phone:</b> Media Center as a remote (recorder with a teleprompter in step, player, AI Video as a filmstrip), Game Studio from the + menu, pairing without the camera, the terminal fitted to the pane's width, and a sideways remote whose controls swipe away.</li>
+<li><b>20 new badges</b> for what Dax does beyond its accelerators, and the lid switch is back.</li>
+<li><b>First run</b> explains each permission in one line before macOS asks, offers four agents, and spotlights holding an agent.</li>
+<li><b>The pane browser</b> opens GoDaddy, stays signed in across a quit, passes human checks before asking you, and leaves sign-in pages alone.</li>
+<li><b>Fixes:</b> Dax no longer freezes for seconds after launch, times follow the Mac's own time zone, and games no longer ask for the microphone in Dax's name.</li>
 </ul>
 </body></html>
 ]]></description>
-            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.2.2/Dax.zip" length="143011514" type="application/octet-stream" sparkle:edSignature="DMhGsz1gQ+BMAV21OTc1zJlxulqpptm0pVRy2jHRvIy9JabbybrybjQAgKjAkJHWLjWzvxygL+FRCHJqerRdBA=="/>
+            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.3.0/Dax.zip" length="154889785" type="application/octet-stream" sparkle:edSignature="DR3wUHh2Ssdoo8Ru15qxf/zETKuJe0Ihcxl7yOWyp0dRRekGAj8K5gXoLM+hoBLAqW9Zqvk6NsQg4veUmXofAQ=="/>
         </item>
     </channel>
 </rss>
