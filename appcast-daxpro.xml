@@ -3,14 +3,14 @@
     <channel>
         <title>DaxPro</title>
         <item>
-            <title>4.4.0</title>
-            <pubDate>Wed, 23 Dec 2026 01:26:04 +0000</pubDate>
-            <sparkle:version>275</sparkle:version>
-            <sparkle:shortVersionString>4.4.0</sparkle:shortVersionString>
+            <title>4.4.1</title>
+            <pubDate>Wed, 23 Dec 2026 02:39:05 +0000</pubDate>
+            <sparkle:version>276</sparkle:version>
+            <sparkle:shortVersionString>4.4.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Dax 4.4.0</title><body>
-<h1>Dax 4.4.0</h1>
+<html lang="en"><meta charset="utf-8"><title>Dax 4.4.1</title><body>
+<h1>Dax 4.4.1</h1>
 <p>Dax's own game engine with a playable starter, Share live for anyone with a link, and a phone that answers your Mac's Touch ID and never loses a prompt.</p>
 <ul>
 <li><strong>The Dax Game Engine</strong> Games are now built on Dax's own engine, three.js and physics included, with no npm, Node or extra installs. A new game starts as <b>Meadow Run</b>, a playable starter with Maple the red panda at sunset, and your agent turns it into your game. Agents can render, record and replay games headlessly, with sound, and publish them straight to dax.games.</li>
@@ -27,7 +27,7 @@
 </ul>
 </body></html>
 ]]></description>
-            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.4.0/Dax.zip" length="193095977" type="application/octet-stream" sparkle:edSignature="9pxTgGdxhlM7YZD/4QlScDg4/AtDthSZUdd0uZ/2w4rr2DK+LKTWErrG8VH0w1/h7i0V80cyjUSUES47su9zAg=="/>
+            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.4.1/Dax.zip" length="193350100" type="application/octet-stream" sparkle:edSignature="DqI9xE+arMWGWFJR2fJTUd5ndtQwJVP8q8GczaFJYucA3M5XHnQvDh3rkmXzuEYRZ7mJf7XaHhOKjdhdpQ1IDQ=="/>
         </item>
     </channel>
 </rss>
