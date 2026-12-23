@@ -3,22 +3,27 @@
     <channel>
         <title>DaxPro</title>
         <item>
-            <title>4.4.2</title>
-            <pubDate>Wed, 23 Dec 2026 07:13:31 +0000</pubDate>
-            <sparkle:version>277</sparkle:version>
-            <sparkle:shortVersionString>4.4.2</sparkle:shortVersionString>
+            <title>4.4.3</title>
+            <pubDate>Wed, 23 Dec 2026 13:05:44 +0000</pubDate>
+            <sparkle:version>278</sparkle:version>
+            <sparkle:shortVersionString>4.4.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Dax 4.4.2</title><body>
-<h1>Dax 4.4.2</h1>
-<p>Return on the folder card now means Yes, and agents can open a second Game Studio when you ask for one.</p>
+<html lang="en"><meta charset="utf-8"><title>Dax 4.4.3</title><body>
+<h1>Dax 4.4.3</h1>
+<p>A new Claude or Codex walks you through its first questions on Dax's cards, and Codex gets the same folder card as Claude.</p>
+<h3>New</h3>
 <ul>
-<li><b>Return means Yes on the folder card:</b> when Claude asks to work in a new folder, pressing Return now answers the Yes the card highlights. Before, Return went to Claude's own menu, which sits on "No, exit", and Claude quit.</li>
-<li><b>A second Game Studio:</b> ask your agent for two games side by side and it opens a second Game Studio, instead of swapping the first one.</li>
+<li><b>First-run questions on a card:</b> the first time Claude Code runs, it asks whether you want dark or light, then how you'll use it; the first time Codex runs, it asks how you'll sign in. Dax now shows each of these as a card in plain words, with the recommended answer first and Return to choose it, so a newcomer never has to read a terminal menu. Claude's other text styles are one tap away under <b>More styles</b>.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li><b>Codex's folder card:</b> the first time Codex opens in a new project, Dax now asks "Let Codex work in this folder?" in plain words, with <b>Trust and continue</b> recommended and Return to choose it, the same card Claude gets. Before, the card showed half a sentence cut from Codex's own text.</li>
+<li><b>Cards in short panes:</b> in a short pane a card now drops its picture and note so its answers stay in view.</li>
 </ul>
 </body></html>
 ]]></description>
-            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.4.2/Dax.zip" length="193356290" type="application/octet-stream" sparkle:edSignature="+TMine3EIpDvvXL0ak60+WAYoPnIWg45QiX/tEpPAJFeDtxua93KXGyyndJ9IeCc0TJAFtCEiHqgRRNuj2qWAQ=="/>
+            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.4.3/Dax.zip" length="193416903" type="application/octet-stream" sparkle:edSignature="/y185sttNcDe0uBDrJdEFwgW1sWtcDqNi4DTyxVk133nXT7Wzh8ZFBu7P0DJzDNFN5En1XkNBawdlwoZSIs9Dw=="/>
         </item>
     </channel>
 </rss>
