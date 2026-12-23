@@ -3,32 +3,31 @@
     <channel>
         <title>DaxPro</title>
         <item>
-            <title>4.3.0</title>
-            <pubDate>Fri, 18 Dec 2026 08:41:20 +0000</pubDate>
-            <sparkle:version>274</sparkle:version>
-            <sparkle:shortVersionString>4.3.0</sparkle:shortVersionString>
+            <title>4.4.0</title>
+            <pubDate>Wed, 23 Dec 2026 01:26:04 +0000</pubDate>
+            <sparkle:version>275</sparkle:version>
+            <sparkle:shortVersionString>4.4.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Dax 4.3.0</title><body>
-<h1>Dax 4.3.0</h1>
-<p>Go live from Dax, publish games to dax.games, agents that already know Dax's tools, and a phone that hears your Mac.</p>
+<html lang="en"><meta charset="utf-8"><title>Dax 4.4.0</title><body>
+<h1>Dax 4.4.0</h1>
+<p>Dax's own game engine with a playable starter, Share live for anyone with a link, and a phone that answers your Mac's Touch ID and never loses a prompt.</p>
 <ul>
-<li><strong>Go live from Dax</strong> Live puts your cameras, screens and pictures together in scenes, each with its own layers, Green Screen, rounded corners and presets. Record takes, or go live on YouTube or any RTMP server.</li>
-<li><strong>Publish games to dax.games</strong> Game Studio's Deploy panel gives a game its own page on dax.games, with a trailer and screenshots its agent makes, a description written from its code, and Stats and Feedback from players. Any agent can publish when you say "publish my game".</li>
-<li><strong>Agents already know Dax</strong> Every agent in a Dax pane is told what Dax's tools can do, so you don't have to say it. Edit the brief in Settings; it reaches OpenCode's free models too, and OpenCode gets Dax cards and questions back at once.</li>
-<li><strong>Your phone, closer to your Mac</strong> Hear the Mac and talk through it from the phone. Files over 95 MB reach the phone through Dax Cloud, with a real progress bar. What you send while the Mac is offline waits and goes when it's back, and the phone shows why a Mac went offline. Every Dax account can now use the iPhone app.</li>
-<li><strong>Share straight from a card</strong> Any picture, video, sound or PDF in an agent's card has a Share button, on the Mac and the phone. Videos open full screen in Dax's own player, and pictures open full screen when clicked.</li>
-<li><b>Agents start reliably:</b> Dax starts the copy of an agent it has proven runs, lets npm-installed agents through when node isn't in /usr/bin, and shows Codex, agy and agents with background shells as working.</li>
-<li><b>The Shelf</b> opens on the desktop you're on when you rest the pointer on its edge, has a tab always on its edge, and scrolls fast on the Mac and the phone.</li>
-<li><b>On the phone:</b> Media Center as a remote (recorder with a teleprompter in step, player, AI Video as a filmstrip), Game Studio from the + menu, pairing without the camera, the terminal fitted to the pane's width, and a sideways remote whose controls swipe away.</li>
-<li><b>20 new badges</b> for what Dax does beyond its accelerators, and the lid switch is back.</li>
-<li><b>First run</b> explains each permission in one line before macOS asks, offers four agents, and spotlights holding an agent.</li>
-<li><b>The pane browser</b> opens GoDaddy, stays signed in across a quit, passes human checks before asking you, and leaves sign-in pages alone.</li>
-<li><b>Fixes:</b> Dax no longer freezes for seconds after launch, times follow the Mac's own time zone, and games no longer ask for the microphone in Dax's name.</li>
+<li><strong>The Dax Game Engine</strong> Games are now built on Dax's own engine, three.js and physics included, with no npm, Node or extra installs. A new game starts as <b>Meadow Run</b>, a playable starter with Maple the red panda at sunset, and your agent turns it into your game. Agents can render, record and replay games headlessly, with sound, and publish them straight to dax.games.</li>
+<li><strong>Share live</strong> Share an agent pane from its title bar and anyone with the link watches it at share.getdax.app, on a computer or a phone. Viewers can react, send prompts and attach files, and nothing reaches your agent until you approve it. Shares end on a time limit you pick, from an hour to until you stop.</li>
+<li><b>Answer Touch ID from your phone:</b> when the Mac asks while you're away, type your password on the iPhone. It goes only to the app that asked, and the phone names it.</li>
+<li><b>Prompt History:</b> every prompt you send from the phone is kept until its agent has it, even on a bad network, and the phone tells you what became of each one.</li>
+<li><b>Codex cards always land:</b> Approve and Ask cards wait up to an hour and still reach the right conversation, and an agent waiting on a card shows as <b>Artifact open</b>.</li>
+<li><b>Game Studio on the phone:</b> pick a game from playable rows, pull to refresh, and watch it load before the live video starts.</li>
+<li><b>First run:</b> pick several agents at once, each installs in view, and a fresh install launches as you, not the installer.</li>
+<li><b>Phones paired with a Windows or Android computer</b> get their own words and icons for it.</li>
+<li><b>Panes rename themselves</b> a few seconds after their agent takes a prompt, and ⌃⇧ asks the agent to show an artifact.</li>
+<li><b>Codex and OpenCode:</b> Dax's tools are pre-approved in Codex, Dax's hooks are trusted, and OpenCode 2 is supported.</li>
+<li><b>Fixes:</b> typing in a web field no longer leaks into the terminal beside it, the lid switch guides you through its permission, and the installer names the macOS version an old Mac needs.</li>
 </ul>
 </body></html>
 ]]></description>
-            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.3.0/Dax.zip" length="154889785" type="application/octet-stream" sparkle:edSignature="DR3wUHh2Ssdoo8Ru15qxf/zETKuJe0Ihcxl7yOWyp0dRRekGAj8K5gXoLM+hoBLAqW9Zqvk6NsQg4veUmXofAQ=="/>
+            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.4.0/Dax.zip" length="193095977" type="application/octet-stream" sparkle:edSignature="9pxTgGdxhlM7YZD/4QlScDg4/AtDthSZUdd0uZ/2w4rr2DK+LKTWErrG8VH0w1/h7i0V80cyjUSUES47su9zAg=="/>
         </item>
     </channel>
 </rss>
