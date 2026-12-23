@@ -1,0 +1,18 @@
+{
+ "version": "4.4.2",
+ "date": "2026-12-23",
+ "summary": "Return on the folder card now means Yes, and agents can open a second Game Studio when you ask for one.",
+ "sections": [
+  {
+   "title": "Fixes",
+   "items": [
+    {
+     "body": "**Return means Yes on the folder card:** when Claude asks to work in a new folder, pressing Return now answers the Yes the card highlights. Before, Return went to Claude's own menu, which sits on \"No, exit\", and Claude quit."
+    },
+    {
+     "body": "**A second Game Studio:** ask your agent for two games side by side and it opens a second Game Studio, instead of swapping the first one."
+    }
+   ]
+  }
+ ]
+}
