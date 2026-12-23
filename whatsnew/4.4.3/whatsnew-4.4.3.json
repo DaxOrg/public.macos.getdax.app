@@ -1,0 +1,26 @@
+{
+ "version": "4.4.3",
+ "date": "2026-12-23",
+ "summary": "A new Claude or Codex walks you through its first questions on Dax's cards, and Codex gets the same folder card as Claude.",
+ "sections": [
+  {
+   "title": "New",
+   "items": [
+    {
+     "body": "**First-run questions on a card:** the first time Claude Code runs, it asks whether you want dark or light, then how you'll use it; the first time Codex runs, it asks how you'll sign in. Dax now shows each of these as a card in plain words, with the recommended answer first and Return to choose it, so a newcomer never has to read a terminal menu. Claude's other text styles are one tap away under **More styles**."
+    }
+   ]
+  },
+  {
+   "title": "Fixes",
+   "items": [
+    {
+     "body": "**Codex's folder card:** the first time Codex opens in a new project, Dax now asks \"Let Codex work in this folder?\" in plain words, with **Trust and continue** recommended and Return to choose it, the same card Claude gets. Before, the card showed half a sentence cut from Codex's own text."
+    },
+    {
+     "body": "**Cards in short panes:** in a short pane a card now drops its picture and note so its answers stay in view."
+    }
+   ]
+  }
+ ]
+}
