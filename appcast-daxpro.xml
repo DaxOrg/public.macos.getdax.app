@@ -3,31 +3,22 @@
     <channel>
         <title>DaxPro</title>
         <item>
-            <title>4.4.1</title>
-            <pubDate>Wed, 23 Dec 2026 02:39:05 +0000</pubDate>
-            <sparkle:version>276</sparkle:version>
-            <sparkle:shortVersionString>4.4.1</sparkle:shortVersionString>
+            <title>4.4.2</title>
+            <pubDate>Wed, 23 Dec 2026 07:13:31 +0000</pubDate>
+            <sparkle:version>277</sparkle:version>
+            <sparkle:shortVersionString>4.4.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Dax 4.4.1</title><body>
-<h1>Dax 4.4.1</h1>
-<p>Dax's own game engine with a playable starter, Share live for anyone with a link, and a phone that answers your Mac's Touch ID and never loses a prompt.</p>
+<html lang="en"><meta charset="utf-8"><title>Dax 4.4.2</title><body>
+<h1>Dax 4.4.2</h1>
+<p>Return on the folder card now means Yes, and agents can open a second Game Studio when you ask for one.</p>
 <ul>
-<li><strong>The Dax Game Engine</strong> Games are now built on Dax's own engine, three.js and physics included, with no npm, Node or extra installs. A new game starts as <b>Meadow Run</b>, a playable starter with Maple the red panda at sunset, and your agent turns it into your game. Agents can render, record and replay games headlessly, with sound, and publish them straight to dax.games.</li>
-<li><strong>Share live</strong> Share an agent pane from its title bar and anyone with the link watches it at share.getdax.app, on a computer or a phone. Viewers can react, send prompts and attach files, and nothing reaches your agent until you approve it. Shares end on a time limit you pick, from an hour to until you stop.</li>
-<li><b>Answer Touch ID from your phone:</b> when the Mac asks while you're away, type your password on the iPhone. It goes only to the app that asked, and the phone names it.</li>
-<li><b>Prompt History:</b> every prompt you send from the phone is kept until its agent has it, even on a bad network, and the phone tells you what became of each one.</li>
-<li><b>Codex cards always land:</b> Approve and Ask cards wait up to an hour and still reach the right conversation, and an agent waiting on a card shows as <b>Artifact open</b>.</li>
-<li><b>Game Studio on the phone:</b> pick a game from playable rows, pull to refresh, and watch it load before the live video starts.</li>
-<li><b>First run:</b> pick several agents at once, each installs in view, and a fresh install launches as you, not the installer.</li>
-<li><b>Phones paired with a Windows or Android computer</b> get their own words and icons for it.</li>
-<li><b>Panes rename themselves</b> a few seconds after their agent takes a prompt, and ⌃⇧ asks the agent to show an artifact.</li>
-<li><b>Codex and OpenCode:</b> Dax's tools are pre-approved in Codex, Dax's hooks are trusted, and OpenCode 2 is supported.</li>
-<li><b>Fixes:</b> typing in a web field no longer leaks into the terminal beside it, the lid switch guides you through its permission, and the installer names the macOS version an old Mac needs.</li>
+<li><b>Return means Yes on the folder card:</b> when Claude asks to work in a new folder, pressing Return now answers the Yes the card highlights. Before, Return went to Claude's own menu, which sits on "No, exit", and Claude quit.</li>
+<li><b>A second Game Studio:</b> ask your agent for two games side by side and it opens a second Game Studio, instead of swapping the first one.</li>
 </ul>
 </body></html>
 ]]></description>
-            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.4.1/Dax.zip" length="193350100" type="application/octet-stream" sparkle:edSignature="DqI9xE+arMWGWFJR2fJTUd5ndtQwJVP8q8GczaFJYucA3M5XHnQvDh3rkmXzuEYRZ7mJf7XaHhOKjdhdpQ1IDQ=="/>
+            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.4.2/Dax.zip" length="193356290" type="application/octet-stream" sparkle:edSignature="+TMine3EIpDvvXL0ak60+WAYoPnIWg45QiX/tEpPAJFeDtxua93KXGyyndJ9IeCc0TJAFtCEiHqgRRNuj2qWAQ=="/>
         </item>
     </channel>
 </rss>
