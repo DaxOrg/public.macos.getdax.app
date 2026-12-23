@@ -1,0 +1,47 @@
+{
+ "version": "4.4.4",
+ "date": "2026-12-23",
+ "summary": "See who is watching a live pane and what they want to send before you say yes, and tell a busy background agent from a finished one.",
+ "sections": [
+  {
+   "title": "New",
+   "items": [
+    {
+     "body": "**Guests with a face:** when someone joins a pane you're sharing live, their card shows the picture and name they picked."
+    },
+    {
+     "body": "**See it before you approve it:** when a guest wants to send a file, Dax shows a real preview of photos, videos, sound and PDFs, with **Decline** beside **Approve**."
+    },
+    {
+     "body": "**Background agents:** an agent that is only working quietly in the background now has a grey dot. It sits just below the running ones and is counted on its folder, so it no longer looks finished."
+    },
+    {
+     "body": "**Ready for the next Dax Companion:** once version 4.4 is in the App Store, you can start, change and stop Share live from your iPhone or iPad, and approve what guests send there."
+    },
+    {
+     "body": "**Usage stats:** Dax now counts more of how it's used, by day and linked to your account, so we can see what helps and what doesn't. It never counts what you type, your files, or what your agents say. Turn it off in **Settings › General › Privacy**."
+    }
+   ]
+  },
+  {
+   "title": "Fixes",
+   "items": [
+    {
+     "body": "**Share live stays put:** its button no longer disappears from the header when the agent stops, finishes or waits for you."
+    },
+    {
+     "body": "**A clean link:** sharing a live pane now shares the link alone. The passcode has its own Copy."
+    },
+    {
+     "body": "**Narrow game panes:** a Game Studio pane no longer spills over the pane beside it. Its buttons fold into a menu instead."
+    },
+    {
+     "body": "**Games keep their colours:** characters and scenery no longer turn black after the Mac's graphics restart."
+    },
+    {
+     "body": "**App Store Connect:** you can sign out of one account and into another in Dax's browser without landing on \"page can't be found\"."
+    }
+   ]
+  }
+ ]
+}
