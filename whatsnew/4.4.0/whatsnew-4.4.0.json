@@ -1,0 +1,49 @@
+{
+ "version": "4.4.0",
+ "date": "2026-12-23",
+ "summary": "Dax's own game engine with a playable starter, Share live for anyone with a link, and a phone that answers your Mac's Touch ID and never loses a prompt.",
+ "sections": [
+  {
+   "title": "Highlights",
+   "items": [
+    {
+     "icon": "gamecontroller",
+     "title": "The Dax Game Engine",
+     "body": "Games are now built on Dax's own engine, three.js and physics included, with no npm, Node or extra installs. A new game starts as **Meadow Run**, a playable starter with Maple the red panda at sunset, and your agent turns it into your game. Agents can render, record and replay games headlessly, with sound, and publish them straight to dax.games."
+    },
+    {
+     "icon": "dot.radiowaves.left.and.right",
+     "title": "Share live",
+     "body": "Share an agent pane from its title bar and anyone with the link watches it at share.getdax.app, on a computer or a phone. Viewers can react, send prompts and attach files, and nothing reaches your agent until you approve it. Shares end on a time limit you pick, from an hour to until you stop."
+    },
+    {
+     "body": "**Answer Touch ID from your phone:** when the Mac asks while you're away, type your password on the iPhone. It goes only to the app that asked, and the phone names it."
+    },
+    {
+     "body": "**Prompt History:** every prompt you send from the phone is kept until its agent has it, even on a bad network, and the phone tells you what became of each one."
+    },
+    {
+     "body": "**Codex cards always land:** Approve and Ask cards wait up to an hour and still reach the right conversation, and an agent waiting on a card shows as **Artifact open**."
+    },
+    {
+     "body": "**Game Studio on the phone:** pick a game from playable rows, pull to refresh, and watch it load before the live video starts."
+    },
+    {
+     "body": "**First run:** pick several agents at once, each installs in view, and a fresh install launches as you, not the installer."
+    },
+    {
+     "body": "**Phones paired with a Windows or Android computer** get their own words and icons for it."
+    },
+    {
+     "body": "**Panes rename themselves** a few seconds after their agent takes a prompt, and ⌃⇧ asks the agent to show an artifact."
+    },
+    {
+     "body": "**Codex and OpenCode:** Dax's tools are pre-approved in Codex, Dax's hooks are trusted, and OpenCode 2 is supported."
+    },
+    {
+     "body": "**Fixes:** typing in a web field no longer leaks into the terminal beside it, the lid switch guides you through its permission, and the installer names the macOS version an old Mac needs."
+    }
+   ]
+  }
+ ]
+}
