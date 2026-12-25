@@ -1,0 +1,52 @@
+{
+ "version": "4.5.0",
+ "date": "2026-12-25",
+ "summary": "Meadow Run now lasts a whole hour, from evening to night to dawn and back. Shared agents can show their work live, and Dax keeps itself on the newest version.",
+ "hero": {
+  "title": "An hour in the meadow",
+  "body": "The starter game in Game Studio has a living sky. One run is one whole day: the sun sets, the stars and the moon come out, mist settles at night, and dawn breaks. There are more bridges to cross, golden wheat and green grass to run through, and a flare when you pass the sun.",
+  "image": "whatsnew-4.5.0-meadow.jpg"
+ },
+ "sections": [
+  {
+   "title": "New",
+   "items": [
+    {
+     "body": "**Show it while you share it:** when you share an agent live, add a **Preview** of a browser, a game or your whole screen. Guests watch the work happen beside the terminal. You can pause it any time."
+    },
+    {
+     "body": "**Always the newest Dax:** Dax now goes straight to the latest version instead of one update at a time, and tells you when it's ready. It never restarts while a restart would lose your work. Automatic updates off? It only offers."
+    },
+    {
+     "body": "**Your cards, drawn like cards:** saved payment cards in Dax's browser are now a grid of real-looking cards. Each can keep its billing address, so checkout fills itself in. An agent has to ask before it saves one."
+    },
+    {
+     "body": "**A fresh look for setup and Usage:** setup is taller and calmer, Usage shows your credits as a ring and where they went, and blue has made way for silver and sunset orange."
+    },
+    {
+     "body": "**Agents can see any pane:** ask an agent to look at a terminal, a video or the whole Dax window, and it gets a picture without moving your view. Not while you're typing a password."
+    },
+    {
+     "body": "**Buy credits, use AI Video:** credits you buy now work for AI Video too, with or without Pro."
+    },
+    {
+     "body": "**Loop anything:** every video and sound player in Dax has a repeat button. Press **L**."
+    }
+   ]
+  },
+  {
+   "title": "Fixes",
+   "items": [
+    {
+     "body": "**One row per Mac:** a Mac no longer shows twice after an update, and you can remove one that's switched off. Nearby Macs fold into one quiet line."
+    },
+    {
+     "body": "**A crash with open menus:** Dax no longer quits when an open panel changes size."
+    },
+    {
+     "body": "**Site panel:** it stays open through Touch ID, and you can copy each part of a saved card."
+    }
+   ]
+  }
+ ]
+}
