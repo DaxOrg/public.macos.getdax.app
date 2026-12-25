@@ -1,0 +1,21 @@
+{
+ "version": "4.5.1",
+ "date": "2026-12-25",
+ "summary": "A smoother first run: Claude's opening questions always get their card, and Dax's chimes no longer ask for the microphone.",
+ "sections": [
+  {
+   "title": "Fixes",
+   "items": [
+    {
+     "body": "**Claude's first questions, always on a card:** choosing dark or light, and how to sign in, now show as buttons however narrow the pane is."
+    },
+    {
+     "body": "**No surprise microphone question:** on some sound devices, a Dax chime made macOS ask for the microphone and could freeze Dax while it waited. Chimes now play as system sounds and follow your Mac's alert volume."
+    },
+    {
+     "body": "**A clearer hello:** setup now opens with what Dax is, the human harness for terminal AI agents."
+    }
+   ]
+  }
+ ]
+}
