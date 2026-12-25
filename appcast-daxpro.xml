@@ -3,23 +3,31 @@
     <channel>
         <title>DaxPro</title>
         <item>
-            <title>4.5.1</title>
-            <pubDate>Fri, 25 Dec 2026 09:38:41 +0000</pubDate>
-            <sparkle:version>281</sparkle:version>
-            <sparkle:shortVersionString>4.5.1</sparkle:shortVersionString>
+            <title>4.5.2</title>
+            <pubDate>Fri, 25 Dec 2026 22:51:16 +0000</pubDate>
+            <sparkle:version>282</sparkle:version>
+            <sparkle:shortVersionString>4.5.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Dax 4.5.1</title><body>
-<h1>Dax 4.5.1</h1>
-<p>A smoother first run: Claude's opening questions always get their card, and Dax's chimes no longer ask for the microphone.</p>
+<html lang="en"><meta charset="utf-8"><title>Dax 4.5.2</title><body>
+<h1>Dax 4.5.2</h1>
+<p>When Claude Code stops to ask about a risky command, Dax tells you what it does in plain words and waits for your Yes or No. And dictation on Pro no longer runs out.</p>
+<p><b>Know what you're saying yes to</b> Even in YOLO mode, Claude Code sometimes stops to ask about a delete or a command it can't check. Dax now shows it on a card, on your Mac and your iPhone. If the command is too long to read, your own Claude explains it in a line or two.</p>
+<h3>New</h3>
 <ul>
-<li><b>Claude's first questions, always on a card:</b> choosing dark or light, and how to sign in, now show as buttons however narrow the pane is.</li>
-<li><b>No surprise microphone question:</b> on some sound devices, a Dax chime made macOS ask for the microphone and could freeze Dax while it waited. Chimes now play as system sounds and follow your Mac's alert volume.</li>
-<li><b>A clearer hello:</b> setup now opens with what Dax is, the human harness for terminal AI agents.</li>
+<li><b>Wait for me:</b> need time to think? Press the hourglass and the question stays until you answer. Otherwise it waits just under two minutes, then tells Claude no and asks it to find a safer way.</li>
+<li><b>Dax never says yes for you:</b> it only explains and asks. For a delete that reaches your home folder, your disk or a whole project, No is the highlighted answer.</li>
+<li><b>Unlimited dictation on Pro:</b> talk to your agents for as long as you like. If the connection drops, dictation picks up from your last words. After 50 hours in a month, your Mac's own dictation takes over.</li>
+<li><b>New credits:</b> a portrait for the dedication, and names that roll like the end of a film.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li><b>Replies from your iPhone get through:</b> answer a card after your Mac restarted or the card closed, and your words still reach the agent. If that agent is gone, they're copied to your Mac's clipboard and Dax tells you.</li>
+<li><b>No lost words:</b> dictation on your Mac no longer drops the end of what you said when speech recognition finishes early.</li>
 </ul>
 </body></html>
 ]]></description>
-            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.5.1/Dax.zip" length="196559386" type="application/octet-stream" sparkle:edSignature="ry3kCOL5XMFgh0525NfVV/vRks5fFaV6mJlAIM8uW6/dY+CtfYoFgVHw9NToyNRi9rAEC2gA7i89uLqGkJi2Aw=="/>
+            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.5.2/Dax.zip" length="197119598" type="application/octet-stream" sparkle:edSignature="gfAJ1tkC0WNq3HOP4FFf7AfGe9nPFOqYJlYms3ywS4dFGgLMyB+II5sakNKvKQD57gkiNRoLhXwKDjUxN0myAQ=="/>
         </item>
     </channel>
 </rss>
