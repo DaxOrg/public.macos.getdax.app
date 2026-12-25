@@ -3,34 +3,35 @@
     <channel>
         <title>DaxPro</title>
         <item>
-            <title>4.4.4</title>
-            <pubDate>Wed, 23 Dec 2026 22:06:53 +0000</pubDate>
-            <sparkle:version>279</sparkle:version>
-            <sparkle:shortVersionString>4.4.4</sparkle:shortVersionString>
+            <title>4.5.0</title>
+            <pubDate>Fri, 25 Dec 2026 03:44:52 +0000</pubDate>
+            <sparkle:version>280</sparkle:version>
+            <sparkle:shortVersionString>4.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Dax 4.4.4</title><body>
-<h1>Dax 4.4.4</h1>
-<p>See who is watching a live pane and what they want to send before you say yes, and tell a busy background agent from a finished one.</p>
+<html lang="en"><meta charset="utf-8"><title>Dax 4.5.0</title><body>
+<h1>Dax 4.5.0</h1>
+<p>Meadow Run now lasts a whole hour, from evening to night to dawn and back. Shared agents can show their work live, and Dax keeps itself on the newest version.</p>
+<p><b>An hour in the meadow</b> The starter game in Game Studio has a living sky. One run is one whole day: the sun sets, the stars and the moon come out, mist settles at night, and dawn breaks. There are more bridges to cross, golden wheat and green grass to run through, and a flare when you pass the sun.</p>
 <h3>New</h3>
 <ul>
-<li><b>Guests with a face:</b> when someone joins a pane you're sharing live, their card shows the picture and name they picked.</li>
-<li><b>See it before you approve it:</b> when a guest wants to send a file, Dax shows a real preview of photos, videos, sound and PDFs, with <b>Decline</b> beside <b>Approve</b>.</li>
-<li><b>Background agents:</b> an agent that is only working quietly in the background now has a grey dot. It sits just below the running ones and is counted on its folder, so it no longer looks finished.</li>
-<li><b>Ready for the next Dax Companion:</b> once version 4.4 is in the App Store, you can start, change and stop Share live from your iPhone or iPad, and approve what guests send there.</li>
-<li><b>Usage stats:</b> Dax now counts more of how it's used, by day and linked to your account, so we can see what helps and what doesn't. It never counts what you type, your files, or what your agents say. Turn it off in <b>Settings › General › Privacy</b>.</li>
+<li><b>Show it while you share it:</b> when you share an agent live, add a <b>Preview</b> of a browser, a game or your whole screen. Guests watch the work happen beside the terminal. You can pause it any time.</li>
+<li><b>Always the newest Dax:</b> Dax now goes straight to the latest version instead of one update at a time, and tells you when it's ready. It never restarts while a restart would lose your work. Automatic updates off? It only offers.</li>
+<li><b>Your cards, drawn like cards:</b> saved payment cards in Dax's browser are now a grid of real-looking cards. Each can keep its billing address, so checkout fills itself in. An agent has to ask before it saves one.</li>
+<li><b>A fresh look for setup and Usage:</b> setup is taller and calmer, Usage shows your credits as a ring and where they went, and blue has made way for silver and sunset orange.</li>
+<li><b>Agents can see any pane:</b> ask an agent to look at a terminal, a video or the whole Dax window, and it gets a picture without moving your view. Not while you're typing a password.</li>
+<li><b>Buy credits, use AI Video:</b> credits you buy now work for AI Video too, with or without Pro.</li>
+<li><b>Loop anything:</b> every video and sound player in Dax has a repeat button. Press <b>L</b>.</li>
 </ul>
 <h3>Fixes</h3>
 <ul>
-<li><b>Share live stays put:</b> its button no longer disappears from the header when the agent stops, finishes or waits for you.</li>
-<li><b>A clean link:</b> sharing a live pane now shares the link alone. The passcode has its own Copy.</li>
-<li><b>Narrow game panes:</b> a Game Studio pane no longer spills over the pane beside it. Its buttons fold into a menu instead.</li>
-<li><b>Games keep their colours:</b> characters and scenery no longer turn black after the Mac's graphics restart.</li>
-<li><b>App Store Connect:</b> you can sign out of one account and into another in Dax's browser without landing on "page can't be found".</li>
+<li><b>One row per Mac:</b> a Mac no longer shows twice after an update, and you can remove one that's switched off. Nearby Macs fold into one quiet line.</li>
+<li><b>A crash with open menus:</b> Dax no longer quits when an open panel changes size.</li>
+<li><b>Site panel:</b> it stays open through Touch ID, and you can copy each part of a saved card.</li>
 </ul>
 </body></html>
 ]]></description>
-            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.4.4/Dax.zip" length="193845223" type="application/octet-stream" sparkle:edSignature="jhy0WTwO5ZZtSbP9aNv/rKiaR9LHch5/OprHfBbnXKjUSlTnHhjM+pLEBX2pcxNmXpiRAB8JZXZYPfFfeRghDw=="/>
+            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.5.0/Dax.zip" length="196061103" type="application/octet-stream" sparkle:edSignature="YehJsE/EhHeWucgc0B1RK9oXLM3vFWmTJCIZ23JU53v6fiaflYrPyIbGgbi4ftcZJoVL+dFAl/Gg48CwDKtGBg=="/>
         </item>
     </channel>
 </rss>
