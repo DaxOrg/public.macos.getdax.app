@@ -3,35 +3,23 @@
     <channel>
         <title>DaxPro</title>
         <item>
-            <title>4.5.0</title>
-            <pubDate>Fri, 25 Dec 2026 03:44:52 +0000</pubDate>
-            <sparkle:version>280</sparkle:version>
-            <sparkle:shortVersionString>4.5.0</sparkle:shortVersionString>
+            <title>4.5.1</title>
+            <pubDate>Fri, 25 Dec 2026 09:38:41 +0000</pubDate>
+            <sparkle:version>281</sparkle:version>
+            <sparkle:shortVersionString>4.5.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Dax 4.5.0</title><body>
-<h1>Dax 4.5.0</h1>
-<p>Meadow Run now lasts a whole hour, from evening to night to dawn and back. Shared agents can show their work live, and Dax keeps itself on the newest version.</p>
-<p><b>An hour in the meadow</b> The starter game in Game Studio has a living sky. One run is one whole day: the sun sets, the stars and the moon come out, mist settles at night, and dawn breaks. There are more bridges to cross, golden wheat and green grass to run through, and a flare when you pass the sun.</p>
-<h3>New</h3>
+<html lang="en"><meta charset="utf-8"><title>Dax 4.5.1</title><body>
+<h1>Dax 4.5.1</h1>
+<p>A smoother first run: Claude's opening questions always get their card, and Dax's chimes no longer ask for the microphone.</p>
 <ul>
-<li><b>Show it while you share it:</b> when you share an agent live, add a <b>Preview</b> of a browser, a game or your whole screen. Guests watch the work happen beside the terminal. You can pause it any time.</li>
-<li><b>Always the newest Dax:</b> Dax now goes straight to the latest version instead of one update at a time, and tells you when it's ready. It never restarts while a restart would lose your work. Automatic updates off? It only offers.</li>
-<li><b>Your cards, drawn like cards:</b> saved payment cards in Dax's browser are now a grid of real-looking cards. Each can keep its billing address, so checkout fills itself in. An agent has to ask before it saves one.</li>
-<li><b>A fresh look for setup and Usage:</b> setup is taller and calmer, Usage shows your credits as a ring and where they went, and blue has made way for silver and sunset orange.</li>
-<li><b>Agents can see any pane:</b> ask an agent to look at a terminal, a video or the whole Dax window, and it gets a picture without moving your view. Not while you're typing a password.</li>
-<li><b>Buy credits, use AI Video:</b> credits you buy now work for AI Video too, with or without Pro.</li>
-<li><b>Loop anything:</b> every video and sound player in Dax has a repeat button. Press <b>L</b>.</li>
-</ul>
-<h3>Fixes</h3>
-<ul>
-<li><b>One row per Mac:</b> a Mac no longer shows twice after an update, and you can remove one that's switched off. Nearby Macs fold into one quiet line.</li>
-<li><b>A crash with open menus:</b> Dax no longer quits when an open panel changes size.</li>
-<li><b>Site panel:</b> it stays open through Touch ID, and you can copy each part of a saved card.</li>
+<li><b>Claude's first questions, always on a card:</b> choosing dark or light, and how to sign in, now show as buttons however narrow the pane is.</li>
+<li><b>No surprise microphone question:</b> on some sound devices, a Dax chime made macOS ask for the microphone and could freeze Dax while it waited. Chimes now play as system sounds and follow your Mac's alert volume.</li>
+<li><b>A clearer hello:</b> setup now opens with what Dax is, the human harness for terminal AI agents.</li>
 </ul>
 </body></html>
 ]]></description>
-            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.5.0/Dax.zip" length="196061103" type="application/octet-stream" sparkle:edSignature="YehJsE/EhHeWucgc0B1RK9oXLM3vFWmTJCIZ23JU53v6fiaflYrPyIbGgbi4ftcZJoVL+dFAl/Gg48CwDKtGBg=="/>
+            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.5.1/Dax.zip" length="196559386" type="application/octet-stream" sparkle:edSignature="ry3kCOL5XMFgh0525NfVV/vRks5fFaV6mJlAIM8uW6/dY+CtfYoFgVHw9NToyNRi9rAEC2gA7i89uLqGkJi2Aw=="/>
         </item>
     </channel>
 </rss>
