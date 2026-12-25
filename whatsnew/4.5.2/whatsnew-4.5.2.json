@@ -1,0 +1,40 @@
+{
+ "version": "4.5.2",
+ "date": "2026-12-25",
+ "summary": "When Claude Code stops to ask about a risky command, Dax tells you what it does in plain words and waits for your Yes or No. And dictation on Pro no longer runs out.",
+ "hero": {
+  "title": "Know what you're saying yes to",
+  "body": "Even in YOLO mode, Claude Code sometimes stops to ask about a delete or a command it can't check. Dax now shows it on a card, on your Mac and your iPhone. If the command is too long to read, your own Claude explains it in a line or two.",
+  "image": "whatsnew-4.5.2-ask.jpg"
+ },
+ "sections": [
+  {
+   "title": "New",
+   "items": [
+    {
+     "body": "**Wait for me:** need time to think? Press the hourglass and the question stays until you answer. Otherwise it waits just under two minutes, then tells Claude no and asks it to find a safer way."
+    },
+    {
+     "body": "**Dax never says yes for you:** it only explains and asks. For a delete that reaches your home folder, your disk or a whole project, No is the highlighted answer."
+    },
+    {
+     "body": "**Unlimited dictation on Pro:** talk to your agents for as long as you like. If the connection drops, dictation picks up from your last words. After 50 hours in a month, your Mac's own dictation takes over."
+    },
+    {
+     "body": "**New credits:** a portrait for the dedication, and names that roll like the end of a film."
+    }
+   ]
+  },
+  {
+   "title": "Fixes",
+   "items": [
+    {
+     "body": "**Replies from your iPhone get through:** answer a card after your Mac restarted or the card closed, and your words still reach the agent. If that agent is gone, they're copied to your Mac's clipboard and Dax tells you."
+    },
+    {
+     "body": "**No lost words:** dictation on your Mac no longer drops the end of what you said when speech recognition finishes early."
+    }
+   ]
+  }
+ ]
+}
