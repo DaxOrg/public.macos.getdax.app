@@ -1,0 +1,50 @@
+{
+ "version": "4.5.3",
+ "date": "2026-12-26",
+ "summary": "Your agent's terminal on your iPhone keeps up as it works, and scrolling it leaves your Mac alone. Setting up Dax for the first time is calmer too.",
+ "sections": [
+  {
+   "title": "Highlights",
+   "items": [
+    {
+     "icon": "iphone",
+     "title": "Your agent's terminal, live on your iPhone",
+     "body": "New text appears on your phone while your agent works. Scroll back through what Claude Code said, and the terminal on your Mac stays where it is. This needs Dax Companion 4.5 on your iPhone, which is on its way to the App Store.",
+     "image": "whatsnew-4.5.3-terminal.png",
+     "phone": {
+      "image": "whatsnew-4.5.3-terminal-3d.png",
+      "focus": [0.5, 0.66, 2.3]
+     }
+    },
+    {
+     "icon": "square.grid.2x2",
+     "title": "Watch your agents arrive",
+     "body": "New to Dax? Pick your agents during setup and see each one install. Dax opens Get started when they're ready, or you can carry on without waiting.",
+     "image": "whatsnew-4.5.3-agents.jpg"
+    }
+   ]
+  },
+  {
+   "title": "Better",
+   "items": [
+    {
+     "body": "**Fewer questions on day one:** Dax asks to use your local network when you first open the list of your other Macs, not the moment setup ends."
+    },
+    {
+     "body": "**Type your phone's code:** Get started has a field for the code on your iPhone, for when you can't scan."
+    },
+    {
+     "body": "**Clearer Usage:** AI video has its own line, and AI answers and searches are counted together. You can also see how many AI videos your credits would make."
+    }
+   ]
+  },
+  {
+   "title": "Fixes",
+   "items": [
+    {
+     "body": "**Setup moves on at once:** pressing Carry on after choosing Dax's tools no longer pauses, and pressing it twice no longer takes you back a page."
+    }
+   ]
+  }
+ ]
+}
