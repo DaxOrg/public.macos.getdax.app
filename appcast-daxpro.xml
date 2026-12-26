@@ -3,31 +3,33 @@
     <channel>
         <title>DaxPro</title>
         <item>
-            <title>4.5.2</title>
-            <pubDate>Fri, 25 Dec 2026 22:51:16 +0000</pubDate>
-            <sparkle:version>282</sparkle:version>
-            <sparkle:shortVersionString>4.5.2</sparkle:shortVersionString>
+            <title>4.5.3</title>
+            <pubDate>Sat, 26 Dec 2026 07:20:59 +0000</pubDate>
+            <sparkle:version>283</sparkle:version>
+            <sparkle:shortVersionString>4.5.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Dax 4.5.2</title><body>
-<h1>Dax 4.5.2</h1>
-<p>When Claude Code stops to ask about a risky command, Dax tells you what it does in plain words and waits for your Yes or No. And dictation on Pro no longer runs out.</p>
-<p><b>Know what you're saying yes to</b> Even in YOLO mode, Claude Code sometimes stops to ask about a delete or a command it can't check. Dax now shows it on a card, on your Mac and your iPhone. If the command is too long to read, your own Claude explains it in a line or two.</p>
-<h3>New</h3>
+<html lang="en"><meta charset="utf-8"><title>Dax 4.5.3</title><body>
+<h1>Dax 4.5.3</h1>
+<p>Your agent's terminal on your iPhone keeps up as it works, and scrolling it leaves your Mac alone. Setting up Dax for the first time is calmer too.</p>
+<h3>Highlights</h3>
 <ul>
-<li><b>Wait for me:</b> need time to think? Press the hourglass and the question stays until you answer. Otherwise it waits just under two minutes, then tells Claude no and asks it to find a safer way.</li>
-<li><b>Dax never says yes for you:</b> it only explains and asks. For a delete that reaches your home folder, your disk or a whole project, No is the highlighted answer.</li>
-<li><b>Unlimited dictation on Pro:</b> talk to your agents for as long as you like. If the connection drops, dictation picks up from your last words. After 50 hours in a month, your Mac's own dictation takes over.</li>
-<li><b>New credits:</b> a portrait for the dedication, and names that roll like the end of a film.</li>
+<li><strong>Your agent's terminal, live on your iPhone</strong> New text appears on your phone while your agent works. Scroll back through what Claude Code said, and the terminal on your Mac stays where it is. This needs Dax Companion 4.5 on your iPhone, which is on its way to the App Store.</li>
+<li><strong>Watch your agents arrive</strong> New to Dax? Pick your agents during setup and see each one install. Dax opens Get started when they're ready, or you can carry on without waiting.</li>
+</ul>
+<h3>Better</h3>
+<ul>
+<li><b>Fewer questions on day one:</b> Dax asks to use your local network when you first open the list of your other Macs, not the moment setup ends.</li>
+<li><b>Type your phone's code:</b> Get started has a field for the code on your iPhone, for when you can't scan.</li>
+<li><b>Clearer Usage:</b> AI video has its own line, and AI answers and searches are counted together. You can also see how many AI videos your credits would make.</li>
 </ul>
 <h3>Fixes</h3>
 <ul>
-<li><b>Replies from your iPhone get through:</b> answer a card after your Mac restarted or the card closed, and your words still reach the agent. If that agent is gone, they're copied to your Mac's clipboard and Dax tells you.</li>
-<li><b>No lost words:</b> dictation on your Mac no longer drops the end of what you said when speech recognition finishes early.</li>
+<li><b>Setup moves on at once:</b> pressing Carry on after choosing Dax's tools no longer pauses, and pressing it twice no longer takes you back a page.</li>
 </ul>
 </body></html>
 ]]></description>
-            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.5.2/Dax.zip" length="197119598" type="application/octet-stream" sparkle:edSignature="gfAJ1tkC0WNq3HOP4FFf7AfGe9nPFOqYJlYms3ywS4dFGgLMyB+II5sakNKvKQD57gkiNRoLhXwKDjUxN0myAQ=="/>
+            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.5.3/Dax.zip" length="197234556" type="application/octet-stream" sparkle:edSignature="vL5SjY0IvV9w7CKwr4xlp7z1NswNJpMci6KF5iPZtBky9zSSxcE33L0EjSmEn4j92RTNroLQZcvNz2UAB5UiAA=="/>
         </item>
     </channel>
 </rss>
