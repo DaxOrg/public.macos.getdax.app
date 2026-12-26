@@ -3,33 +3,27 @@
     <channel>
         <title>DaxPro</title>
         <item>
-            <title>4.5.3</title>
-            <pubDate>Sat, 26 Dec 2026 07:20:59 +0000</pubDate>
-            <sparkle:version>283</sparkle:version>
-            <sparkle:shortVersionString>4.5.3</sparkle:shortVersionString>
+            <title>4.5.5</title>
+            <pubDate>Sat, 26 Dec 2026 16:13:53 +0000</pubDate>
+            <sparkle:version>284</sparkle:version>
+            <sparkle:shortVersionString>4.5.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Dax 4.5.3</title><body>
-<h1>Dax 4.5.3</h1>
-<p>Your agent's terminal on your iPhone keeps up as it works, and scrolling it leaves your Mac alone. Setting up Dax for the first time is calmer too.</p>
+<html lang="en"><meta charset="utf-8"><title>Dax 4.5.5</title><body>
+<h1>Dax 4.5.5</h1>
+<p>Sign in to Claude, Codex and Antigravity without leaving Dax. The real sign-in page opens over your panes, and you're back in the terminal when it's done.</p>
 <h3>Highlights</h3>
 <ul>
-<li><strong>Your agent's terminal, live on your iPhone</strong> New text appears on your phone while your agent works. Scroll back through what Claude Code said, and the terminal on your Mac stays where it is. This needs Dax Companion 4.5 on your iPhone, which is on its way to the App Store.</li>
-<li><strong>Watch your agents arrive</strong> New to Dax? Pick your agents during setup and see each one install. Dax opens Get started when they're ready, or you can carry on without waiting.</li>
+<li><strong>Sign in right where you are</strong> Choose to sign in to Claude, Codex or Antigravity and Dax blurs behind the agent's own sign-in page. Sign in, and you're back with your agent. Prefer your usual browser? Press Open in my browser. For Claude, this works in panes you open after updating.</li>
 </ul>
 <h3>Better</h3>
 <ul>
-<li><b>Fewer questions on day one:</b> Dax asks to use your local network when you first open the list of your other Macs, not the moment setup ends.</li>
-<li><b>Type your phone's code:</b> Get started has a field for the code on your iPhone, for when you can't scan.</li>
-<li><b>Clearer Usage:</b> AI video has its own line, and AI answers and searches are counted together. You can also see how many AI videos your credits would make.</li>
-</ul>
-<h3>Fixes</h3>
-<ul>
-<li><b>Setup moves on at once:</b> pressing Carry on after choosing Dax's tools no longer pauses, and pressing it twice no longer takes you back a page.</li>
+<li><b>Straight to your prompt:</b> after you sign in to Claude, Dax presses Enter on its “Press Enter to continue” pages for you. Real choices still wait for you.</li>
+<li><b>Antigravity's first questions are cards:</b> choose how to sign in, and whether it can work in your folder, with a click.</li>
 </ul>
 </body></html>
 ]]></description>
-            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.5.3/Dax.zip" length="197234556" type="application/octet-stream" sparkle:edSignature="vL5SjY0IvV9w7CKwr4xlp7z1NswNJpMci6KF5iPZtBky9zSSxcE33L0EjSmEn4j92RTNroLQZcvNz2UAB5UiAA=="/>
+            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.5.5/Dax.zip" length="197576125" type="application/octet-stream" sparkle:edSignature="83nQPlpspUIPQuvjACxC3lCl1HcoxW5fjst1P9QAQ/sLgon3Bbxye5KQ7VjDegPtM728VOMxi7RMjlwiX4XPDA=="/>
         </item>
     </channel>
 </rss>
