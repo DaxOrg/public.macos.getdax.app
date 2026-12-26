@@ -1,0 +1,29 @@
+{
+  "version": "4.5.5",
+  "date": "2026-12-26",
+  "summary": "Sign in to Claude, Codex and Antigravity without leaving Dax. The real sign-in page opens over your panes, and you're back in the terminal when it's done.",
+  "sections": [
+    {
+      "title": "Highlights",
+      "items": [
+        {
+          "icon": "person.badge.key",
+          "title": "Sign in right where you are",
+          "body": "Choose to sign in to Claude, Codex or Antigravity and Dax blurs behind the agent's own sign-in page. Sign in, and you're back with your agent. Prefer your usual browser? Press Open in my browser. For Claude, this works in panes you open after updating.",
+          "image": "whatsnew-4.5.5-signin.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Better",
+      "items": [
+        {
+          "body": "**Straight to your prompt:** after you sign in to Claude, Dax presses Enter on its “Press Enter to continue” pages for you. Real choices still wait for you."
+        },
+        {
+          "body": "**Antigravity's first questions are cards:** choose how to sign in, and whether it can work in your folder, with a click."
+        }
+      ]
+    }
+  ]
+}
