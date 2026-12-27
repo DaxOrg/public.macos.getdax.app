@@ -1,0 +1,43 @@
+{
+  "version": "4.5.6",
+  "date": "2026-12-27",
+  "summary": "Teach your agent a new job. Skills shows everything it already knows, with a library of ready-made skills you can add with one press.",
+  "sections": [
+    {
+      "title": "Highlights",
+      "items": [
+        {
+          "icon": "square.stack.3d.up",
+          "title": "Skills for your agent",
+          "body": "Press the Skills button on your agent's pane, or ⇧⌘S. The Library has nine skills made by Dax, from tidying a messy spreadsheet to reading the fine print. Watch a short film of what each one does, look through results from real tests, then press Install. They work with Claude, Codex, Antigravity and OpenCode. The Library comes with Dax Pro. On a free trial, add your card to use it, and you're charged when the trial ends.",
+          "image": "whatsnew-4.5.6-skills.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Better",
+      "items": [
+        {
+          "body": "**See and add your own skills, free:** the Installed tab lists every skill your agent can use. Drop in a skill's folder, its SKILL.md or a zip to add it, and remove any you don't want."
+        },
+        {
+          "body": "**The browser, Media Center and phone simulators are panels:** open them from Add panel instead of a button on your agent, so they no longer cover it. ⌘G, ⇧⌘P and ⇧⌘E go to each one and back again."
+        }
+      ]
+    },
+    {
+      "title": "Fixes",
+      "items": [
+        {
+          "body": "**Your iPhone finds your Mac again:** if the connection between them stops, Dax now reconnects by itself instead of waiting to be reopened."
+        },
+        {
+          "body": "**Disconnect sticks:** a phone you disconnect stays disconnected, even if your Mac was offline at the time."
+        },
+        {
+          "body": "**Videos play on every artifact:** they now play on cards with several pages too."
+        }
+      ]
+    }
+  ]
+}
