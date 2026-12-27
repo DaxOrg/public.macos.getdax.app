@@ -3,27 +3,33 @@
     <channel>
         <title>DaxPro</title>
         <item>
-            <title>4.5.5</title>
-            <pubDate>Sat, 26 Dec 2026 16:13:53 +0000</pubDate>
-            <sparkle:version>284</sparkle:version>
-            <sparkle:shortVersionString>4.5.5</sparkle:shortVersionString>
+            <title>4.5.6</title>
+            <pubDate>Sun, 27 Dec 2026 21:44:23 +0000</pubDate>
+            <sparkle:version>285</sparkle:version>
+            <sparkle:shortVersionString>4.5.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Dax 4.5.5</title><body>
-<h1>Dax 4.5.5</h1>
-<p>Sign in to Claude, Codex and Antigravity without leaving Dax. The real sign-in page opens over your panes, and you're back in the terminal when it's done.</p>
+<html lang="en"><meta charset="utf-8"><title>Dax 4.5.6</title><body>
+<h1>Dax 4.5.6</h1>
+<p>Teach your agent a new job. Skills shows everything it already knows, with a library of ready-made skills you can add with one press.</p>
 <h3>Highlights</h3>
 <ul>
-<li><strong>Sign in right where you are</strong> Choose to sign in to Claude, Codex or Antigravity and Dax blurs behind the agent's own sign-in page. Sign in, and you're back with your agent. Prefer your usual browser? Press Open in my browser. For Claude, this works in panes you open after updating.</li>
+<li><strong>Skills for your agent</strong> Press the Skills button on your agent's pane, or ⇧⌘S. The Library has nine skills made by Dax, from tidying a messy spreadsheet to reading the fine print. Watch a short film of what each one does, look through results from real tests, then press Install. They work with Claude, Codex, Antigravity and OpenCode. The Library comes with Dax Pro. On a free trial, add your card to use it, and you're charged when the trial ends.</li>
 </ul>
 <h3>Better</h3>
 <ul>
-<li><b>Straight to your prompt:</b> after you sign in to Claude, Dax presses Enter on its “Press Enter to continue” pages for you. Real choices still wait for you.</li>
-<li><b>Antigravity's first questions are cards:</b> choose how to sign in, and whether it can work in your folder, with a click.</li>
+<li><b>See and add your own skills, free:</b> the Installed tab lists every skill your agent can use. Drop in a skill's folder, its SKILL.md or a zip to add it, and remove any you don't want.</li>
+<li><b>The browser, Media Center and phone simulators are panels:</b> open them from Add panel instead of a button on your agent, so they no longer cover it. ⌘G, ⇧⌘P and ⇧⌘E go to each one and back again.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li><b>Your iPhone finds your Mac again:</b> if the connection between them stops, Dax now reconnects by itself instead of waiting to be reopened.</li>
+<li><b>Disconnect sticks:</b> a phone you disconnect stays disconnected, even if your Mac was offline at the time.</li>
+<li><b>Videos play on every artifact:</b> they now play on cards with several pages too.</li>
 </ul>
 </body></html>
 ]]></description>
-            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.5.5/Dax.zip" length="197576125" type="application/octet-stream" sparkle:edSignature="83nQPlpspUIPQuvjACxC3lCl1HcoxW5fjst1P9QAQ/sLgon3Bbxye5KQ7VjDegPtM728VOMxi7RMjlwiX4XPDA=="/>
+            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.5.6/Dax.zip" length="198733222" type="application/octet-stream" sparkle:edSignature="GKgsB0IMDUik8UIdXuQhAuRiW6qi0ivE4bIDDaDAuHfuM4279flAkXYxzIdt+lxXi3yTF96WPjEVNgwPYd0WDQ=="/>
         </item>
     </channel>
 </rss>
