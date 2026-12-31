@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Dax for Windows</title>
+    <description>Versions of Dax for Windows</description>
+    <language>en</language>
+    <item>
+      <title>Dax for Windows 5.0.0</title>
+      <pubDate>Thu, 31 Dec 2026 01:38:09 +00:00</pubDate>
+      <sparkle:version>5.0.0</sparkle:version>
+      <sparkle:shortVersionString>5.0.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/windows-v5.0.0/DaxSetup-5.0.0.exe" sparkle:version="5.0.0" sparkle:shortVersionString="5.0.0" length="177043929" sparkle:os="windows" type="application/x-msdos-program" sparkle:criticalUpdate="false" sparkle:edSignature="jGJf9hE950xd+7tkVrf/jaGiUHW8ssSrxTnWF0580lP/A72A1W0vIp4uktMjyzDj5IezijAhHMbE5VixCW30AA==" />
+    </item>
+  </channel>
+</rss>
