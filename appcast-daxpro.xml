@@ -3,33 +3,56 @@
     <channel>
         <title>DaxPro</title>
         <item>
-            <title>4.5.6</title>
-            <pubDate>Sun, 27 Dec 2026 21:44:23 +0000</pubDate>
-            <sparkle:version>285</sparkle:version>
-            <sparkle:shortVersionString>4.5.6</sparkle:shortVersionString>
+            <title>5.1.0</title>
+            <pubDate>Sat, 02 Jan 2027 05:15:03 +0000</pubDate>
+            <sparkle:version>286</sparkle:version>
+            <sparkle:shortVersionString>5.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Dax 4.5.6</title><body>
-<h1>Dax 4.5.6</h1>
-<p>Teach your agent a new job. Skills shows everything it already knows, with a library of ready-made skills you can add with one press.</p>
+<html lang="en"><meta charset="utf-8"><title>Dax 5.1.0</title><body>
+<h1>New Year, New Dax</h1><p>Dax 5.1.0</p>
+<p>Everything is clear glass now, and your agents are easier to answer, follow and change. Coming from an older version? Scroll down for what you may have missed.</p>
 <h3>Highlights</h3>
 <ul>
-<li><strong>Skills for your agent</strong> Press the Skills button on your agent's pane, or ⇧⌘S. The Library has nine skills made by Dax, from tidying a messy spreadsheet to reading the fine print. Watch a short film of what each one does, look through results from real tests, then press Install. They work with Claude, Codex, Antigravity and OpenCode. The Library comes with Dax Pro. On a free trial, add your card to use it, and you're charged when the trial ends.</li>
+<li><strong>A new look, all over</strong> The main window, tools, notifications and Settings are redrawn in clear glass. Buttons light up under your pointer and give when you press them. A bright line runs round a panel while its agent works, so you can see who's busy.</li>
+<li><strong>Answer your agent one question at a time</strong> When Claude, Codex, Antigravity or OpenCode asks several things at once, Dax shows one card with one question per step. Go back, change an answer, then send them all together.</li>
+<li><strong>See which page your agent is using</strong> While an agent works in the browser, the border goes round its tab and the page. On YouTube, Dax also skips the ads for you. Turn that off with Skip Ads in the browser's bar.</li>
+<li><strong>Schedules, easier to read</strong> See what runs next and how long until it starts. If the time doesn't suit you, put a run off by 1, 5 or 15 minutes from its countdown card.</li>
+<li><strong>Every tool, one glass launcher</strong> Search for a tool or pick it from the grid. It opens at once. You can move a tool's window by any empty part of it.</li>
+<li><strong>Agents, games and the browser in one list</strong> New panel shows your main agents first, then Game Studio, Media Center, the browser and the rest of Dax's own panels.</li>
 </ul>
 <h3>Better</h3>
 <ul>
-<li><b>See and add your own skills, free:</b> the Installed tab lists every skill your agent can use. Drop in a skill's folder, its SKILL.md or a zip to add it, and remove any you don't want.</li>
-<li><b>The browser, Media Center and phone simulators are panels:</b> open them from Add panel instead of a button on your agent, so they no longer cover it. ⌘G, ⇧⌘P and ⇧⌘E go to each one and back again.</li>
+<li><b>Change the model without typing:</b> open Agent Options on an agent's panel to pick its model and how hard it thinks.</li>
+<li><b>Cards say who is asking and why:</b> every agent's card names the agent and the folder it's in, in everyday words.</li>
+<li><b>Swipe a card away:</b> slide two fingers left or right on a notification. A card that's waiting for an answer goes to the Shelf, so you never lose a question.</li>
+<li><b>Shake a file to share it:</b> pick up a file and shake it, and File Drop opens beside your pointer.</li>
+<li><b>Folders, not projects:</b> Dax now says folder everywhere, and each tab shows the icon of what's inside it.</li>
+<li><b>Games go quiet when you leave them:</b> a game only makes sound while its panel is in focus.</li>
+<li><b>Skills that fit your folder:</b> the library suggests skills for what's in the folder, and Use starts one right away.</li>
+<li><b>Dax opens where you left off,</b> in the last folder you used.</li>
 </ul>
 <h3>Fixes</h3>
 <ul>
-<li><b>Your iPhone finds your Mac again:</b> if the connection between them stops, Dax now reconnects by itself instead of waiting to be reopened.</li>
-<li><b>Disconnect sticks:</b> a phone you disconnect stays disconnected, even if your Mac was offline at the time.</li>
-<li><b>Videos play on every artifact:</b> they now play on cards with several pages too.</li>
+<li><b>Your replies arrive:</b> an answer you give on a card is followed until your agent has it, even if Dax closes in between.</li>
+<li><b>Settings answers every click:</b> some clicks on the sidebar did nothing while a preview was playing.</li>
+<li><b>The menu bar icon opens every time</b> on macOS 27.</li>
+<li><b>"Claude finished" waits for the work in the background,</b> so it no longer comes too early.</li>
+<li><b>A new Mac is ready for agents:</b> no more failed hook the first time Claude starts, and no surprise request to install developer tools.</li>
+</ul>
+<h3>You may have missed</h3>
+<ul>
+<li><strong>Skills for your agent</strong> Press ⇧⌘S on your agent's panel to see what it already knows, and add ready-made skills from the Library. Since 4.5.6.</li>
+<li><strong>Sign in right where you are</strong> Sign in to Claude, Codex or Antigravity without leaving Dax. Since 4.5.5.</li>
+<li><strong>Risky commands, explained</strong> When Claude Code stops to ask about a command, Dax says what it does in plain words and waits for your Yes or No. Since 4.5.2.</li>
+<li><strong>Make your own games</strong> Game Studio has Dax's own engine and Meadow Run, a game you can play at once and change with your agent. Since 4.4, with the full day in 4.5.</li>
+<li><strong>Publish games to dax.games</strong> Give your game its own page, with a trailer and screenshots, from Game Studio's Deploy panel. Since 4.3.</li>
+<li><strong>Go live from Dax</strong> Put your cameras, screens and pictures together in scenes and stream them. Since 4.3.</li>
+<li><b>Share an agent with a link:</b> anyone you send it to can watch the agent work from a computer or phone. Since 4.4.</li>
 </ul>
 </body></html>
 ]]></description>
-            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v4.5.6/Dax.zip" length="198733222" type="application/octet-stream" sparkle:edSignature="GKgsB0IMDUik8UIdXuQhAuRiW6qi0ivE4bIDDaDAuHfuM4279flAkXYxzIdt+lxXi3yTF96WPjEVNgwPYd0WDQ=="/>
+            <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v5.1.0/Dax.zip" length="210398486" type="application/octet-stream" sparkle:edSignature="XuX9szUr1jHjS7dPpOEB55d8olevbNmecDkcQf2c5joz2rjXJp/aEpqZVzC//nFuxcDIWA1D8bmvuMIZt9XWDQ=="/>
         </item>
     </channel>
 </rss>
