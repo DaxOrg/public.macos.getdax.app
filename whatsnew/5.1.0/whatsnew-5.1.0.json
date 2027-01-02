@@ -1,0 +1,114 @@
+{
+  "version": "5.1.0",
+  "date": "2027-01-02",
+  "title": "New Year, New Dax",
+  "summary": "Everything is clear glass now, and your agents are easier to answer, follow and change. Coming from an older version? Scroll down for what you may have missed.",
+  "sections": [
+    {
+      "title": "Highlights",
+      "items": [
+        {
+          "icon": "sparkles",
+          "title": "A new look, all over",
+          "body": "The main window, tools, notifications and Settings are redrawn in clear glass. Buttons light up under your pointer and give when you press them. A bright line runs round a panel while its agent works, so you can see who's busy.",
+          "image": "whatsnew-5.1.0-window.jpg"
+        },
+        {
+          "icon": "list.bullet.rectangle",
+          "title": "Answer your agent one question at a time",
+          "body": "When Claude, Codex, Antigravity or OpenCode asks several things at once, Dax shows one card with one question per step. Go back, change an answer, then send them all together.",
+          "image": "whatsnew-5.1.0-form.jpg"
+        },
+        {
+          "icon": "globe",
+          "title": "See which page your agent is using",
+          "body": "While an agent works in the browser, the border goes round its tab and the page. On YouTube, Dax also skips the ads for you. Turn that off with Skip Ads in the browser's bar.",
+          "image": "whatsnew-5.1.0-browser.jpg"
+        },
+        {
+          "icon": "clock",
+          "title": "Schedules, easier to read",
+          "body": "See what runs next and how long until it starts. If the time doesn't suit you, put a run off by 1, 5 or 15 minutes from its countdown card.",
+          "image": "whatsnew-5.1.0-schedules.jpg"
+        },
+        {
+          "icon": "square.grid.3x3",
+          "title": "Every tool, one glass launcher",
+          "body": "Search for a tool or pick it from the grid. It opens at once. You can move a tool's window by any empty part of it.",
+          "image": "whatsnew-5.1.0-launcher.jpg"
+        },
+        {
+          "icon": "plus.rectangle.on.rectangle",
+          "title": "Agents, games and the browser in one list",
+          "body": "New panel shows your main agents first, then Game Studio, Media Center, the browser and the rest of Dax's own panels.",
+          "image": "whatsnew-5.1.0-new-panel.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Better",
+      "items": [
+        { "body": "**Change the model without typing:** open Agent Options on an agent's panel to pick its model and how hard it thinks." },
+        { "body": "**Cards say who is asking and why:** every agent's card names the agent and the folder it's in, in everyday words." },
+        { "body": "**Swipe a card away:** slide two fingers left or right on a notification. A card that's waiting for an answer goes to the Shelf, so you never lose a question." },
+        { "body": "**Shake a file to share it:** pick up a file and shake it, and File Drop opens beside your pointer." },
+        { "body": "**Folders, not projects:** Dax now says folder everywhere, and each tab shows the icon of what's inside it." },
+        { "body": "**Games go quiet when you leave them:** a game only makes sound while its panel is in focus." },
+        { "body": "**Skills that fit your folder:** the library suggests skills for what's in the folder, and Use starts one right away." },
+        { "body": "**Dax opens where you left off,** in the last folder you used." }
+      ]
+    },
+    {
+      "title": "Fixes",
+      "items": [
+        { "body": "**Your replies arrive:** an answer you give on a card is followed until your agent has it, even if Dax closes in between." },
+        { "body": "**Settings answers every click:** some clicks on the sidebar did nothing while a preview was playing." },
+        { "body": "**The menu bar icon opens every time** on macOS 27." },
+        { "body": "**\"Claude finished\" waits for the work in the background,** so it no longer comes too early." },
+        { "body": "**A new Mac is ready for agents:** no more failed hook the first time Claude starts, and no surprise request to install developer tools." }
+      ]
+    },
+    {
+      "title": "You may have missed",
+      "items": [
+        {
+          "icon": "square.stack.3d.up",
+          "title": "Skills for your agent",
+          "body": "Press ⇧⌘S on your agent's panel to see what it already knows, and add ready-made skills from the Library. Since 4.5.6.",
+          "image": "whatsnew-5.1.0-skills.jpg"
+        },
+        {
+          "icon": "person.badge.key",
+          "title": "Sign in right where you are",
+          "body": "Sign in to Claude, Codex or Antigravity without leaving Dax. Since 4.5.5.",
+          "image": "whatsnew-5.1.0-signin.jpg"
+        },
+        {
+          "icon": "hand.raised",
+          "title": "Risky commands, explained",
+          "body": "When Claude Code stops to ask about a command, Dax says what it does in plain words and waits for your Yes or No. Since 4.5.2.",
+          "image": "whatsnew-5.1.0-ask.jpg"
+        },
+        {
+          "icon": "gamecontroller",
+          "title": "Make your own games",
+          "body": "Game Studio has Dax's own engine and Meadow Run, a game you can play at once and change with your agent. Since 4.4, with the full day in 4.5.",
+          "image": "whatsnew-5.1.0-meadow.jpg"
+        },
+        {
+          "icon": "paperplane",
+          "title": "Publish games to dax.games",
+          "body": "Give your game its own page, with a trailer and screenshots, from Game Studio's Deploy panel. Since 4.3.",
+          "image": "whatsnew-5.1.0-deploy.jpg"
+        },
+        {
+          "icon": "dot.radiowaves.left.and.right",
+          "title": "Go live from Dax",
+          "body": "Put your cameras, screens and pictures together in scenes and stream them. Since 4.3.",
+          "image": "whatsnew-5.1.0-live.jpg"
+        },
+        { "body": "**Share an agent with a link:** anyone you send it to can watch the agent work from a computer or phone. Since 4.4." }
+      ]
+    }
+  ]
+}
