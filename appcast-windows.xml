@@ -5,11 +5,11 @@
     <description>Versions of Dax for Windows</description>
     <language>en</language>
     <item>
-      <title>Dax for Windows 5.0.2</title>
-      <pubDate>Fri, 01 Jan 2027 16:02:28 +00:00</pubDate>
-      <sparkle:version>5.0.2</sparkle:version>
-      <sparkle:shortVersionString>5.0.2</sparkle:shortVersionString>
-      <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/windows-v5.0.2/DaxSetup-5.0.2.exe" sparkle:version="5.0.2" sparkle:shortVersionString="5.0.2" length="177073516" sparkle:os="windows" type="application/x-msdos-program" sparkle:criticalUpdate="false" sparkle:edSignature="VZ5x78ArWOEBJ1mA8bhLiMGX5K6XwTJcPEp1juV/B342xC9Y60M67BCreNUzMj1oHdVLGHc6KZzyR0h1XjTMAQ==" />
+      <title>Dax for Windows 5.1.0</title>
+      <pubDate>Sat, 02 Jan 2027 10:03:32 +00:00</pubDate>
+      <sparkle:version>5.1.0</sparkle:version>
+      <sparkle:shortVersionString>5.1.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/DaxOrg/public.macos.getdax.app/releases/download/windows-v5.1.0/DaxSetup-5.1.0.exe" sparkle:version="5.1.0" sparkle:shortVersionString="5.1.0" length="177932887" sparkle:os="windows" type="application/x-msdos-program" sparkle:criticalUpdate="false" sparkle:edSignature="tJ5ux8DGfJGDj27Y6wp7tmtbezkwPIvvfJ2qrmiBTmH3t6oNS2AyJu+YO/1vychjBDGwxbnLdVHB20pbcE+sDg==" />
     </item>
   </channel>
 </rss>
